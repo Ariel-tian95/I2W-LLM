@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 模型权重：2.4 GB，不入库
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# 大体积二进制数据（每个 6 MB × 20 ≈ 122 MB，另有 115 MB 交接包）
+data/imat/*.npy
+data/imat/*.jsonl
+data/**/images/
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.webp
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,82 @@
+{
+  "checkpoint_epoch": 30,
+  "categories": [
+    "dress",
+    "shirt",
+    "toptee"
+  ],
+  "grids": [
+    "2x2",
+    "3stripes",
+    "4x4"
+  ],
+  "lambdas": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "aggs": [
+    "max",
+    "mean"
+  ],
+  "splits": [
+    "probe",
+    "heldout",
+    "all"
+  ],
+  "best_on_probe": {
+    "dress": {
+      "selected_on": "probe (even)",
+      "grid": "4x4",
+      "agg": "mean",
+      "lambda": 0.25,
+      "probe": {
+        "R@10": 24.9752,
+        "R@50": 47.0763,
+        "rank_mean": 360.1
+      },
+      "heldout": {
+        "R@10": 24.0079,
+        "R@50": 47.123,
+        "rank_mean": 324.37
+      }
+    },
+    "shirt": {
+      "selected_on": "probe (even)",
+      "grid": "4x4",
+      "agg": "max",
+      "lambda": 0.25,
+      "probe": {
+        "R@10": 31.3052,
+        "R@50": 49.5584,
+        "rank_mean": 458.2
+      },
+      "heldout": {
+        "R@10": 31.0108,
+        "R@50": 49.1658,
+        "rank_mean": 499.52
+      }
+    },
+    "toptee": {
+      "selected_on": "probe (even)",
+      "grid": "4x4",
+      "agg": "mean",
+      "lambda": 0.25,
+      "probe": {
+        "R@10": 32.8236,
+        "R@50": 52.7013,
+        "rank_mean": 316.56
+      },
+      "heldout": {
+        "R@10": 30.3061,
+        "R@50": 51.7347,
+        "rank_mean": 328.94
+      }
+    }
+  },
+  "device": "cuda",
+  "smoke_test": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "arieltian95/i2w-e4",
+  "title": "I2W E4",
+  "code_file": "e4_kernel.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": ["arieltian95/i2w-experiment-code", "arieltian95/context-i2w-ckpt"],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,67 @@
+{
+  "data_root": "/kaggle/working/fashion-iq/fashion-iq",
+  "images_dir": "/kaggle/working/fashion-iq/fashion-iq/images",
+  "categories": [
+    {
+      "category": "dress",
+      "errors": [],
+      "warnings": [],
+      "queries": 2017,
+      "gallery_ids": 3817,
+      "gallery_unique": 3817,
+      "unique_images_needed": 3817,
+      "missing_files": 0,
+      "unreadable_images": 0,
+      "image_decode_seconds": 14.2,
+      "ok": true
+    },
+    {
+      "category": "shirt",
+      "errors": [],
+      "warnings": [],
+      "queries": 2038,
+      "gallery_ids": 6346,
+      "gallery_unique": 6346,
+      "unique_images_needed": 6346,
+      "missing_files": 0,
+      "unreadable_images": 0,
+      "image_decode_seconds": 26.4,
+      "ok": true
+    },
+    {
+      "category": "toptee",
+      "errors": [],
+      "warnings": [],
+      "queries": 1961,
+      "gallery_ids": 5373,
+      "gallery_unique": 5373,
+      "unique_images_needed": 5373,
+      "missing_files": 0,
+      "unreadable_images": 0,
+      "image_decode_seconds": 21.6,
+      "ok": true
+    }
+  ],
+  "checkpoint": {
+    "path": "/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt",
+    "errors": [],
+    "warnings": [],
+    "size_bytes": 2532409369,
+    "sha256": "155bb110234bc6aaba60045173eb6bfce402928ad288ba5188dbe13c46676eb4",
+    "epoch": 30,
+    "state_dict_params": 446,
+    "state_dict_prefixed_module": true,
+    "state_dict_img2text_params": 91,
+    "state_dict_img2text_prefixed_module": true,
+    "W_R_param_names": [
+      "module.W_R.weight_g",
+      "module.W_R.weight_v"
+    ]
+  },
+  "expected_reference": {
+    "total_queries": 6016,
+    "unique_images": 15415
+  },
+  "total_queries": 6016,
+  "ready_for_evaluation": true
+}

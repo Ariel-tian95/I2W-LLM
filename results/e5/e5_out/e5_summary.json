@@ -1,0 +1,103 @@
+{
+  "checkpoint_epoch": 30,
+  "categories": [
+    "dress",
+    "shirt",
+    "toptee"
+  ],
+  "gammas": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "deltas": [
+    0.0,
+    0.05,
+    0.1
+  ],
+  "e1a_lambda": 0.25,
+  "topk": 100,
+  "splits": [
+    "probe",
+    "heldout",
+    "all"
+  ],
+  "configs": {
+    "g0_d0": {
+      "probe_avg_R@10": 29.4025,
+      "heldout_avg_R@10": 28.519,
+      "probe_avg_R@50": 49.2403,
+      "heldout_avg_R@50": 49.6745
+    },
+    "g0_d0.05": {
+      "probe_avg_R@10": 29.6979,
+      "heldout_avg_R@10": 28.6554,
+      "probe_avg_R@50": 50.1772,
+      "heldout_avg_R@50": 50.4356
+    },
+    "g0_d0.1": {
+      "probe_avg_R@10": 30.1295,
+      "heldout_avg_R@10": 28.9839,
+      "probe_avg_R@50": 50.9156,
+      "heldout_avg_R@50": 50.6126
+    },
+    "g0.1_d0": {
+      "probe_avg_R@10": 29.8637,
+      "heldout_avg_R@10": 28.6521,
+      "probe_avg_R@50": 49.5083,
+      "heldout_avg_R@50": 50.3043
+    },
+    "g0.1_d0.05": {
+      "probe_avg_R@10": 30.2302,
+      "heldout_avg_R@10": 29.1191,
+      "probe_avg_R@50": 50.6142,
+      "heldout_avg_R@50": 50.6112
+    },
+    "g0.1_d0.1": {
+      "probe_avg_R@10": 30.3249,
+      "heldout_avg_R@10": 29.3831,
+      "probe_avg_R@50": 51.3803,
+      "heldout_avg_R@50": 50.7843
+    },
+    "g0.25_d0": {
+      "probe_avg_R@10": 29.8586,
+      "heldout_avg_R@10": 29.0873,
+      "probe_avg_R@50": 50.7381,
+      "heldout_avg_R@50": 50.5785
+    },
+    "g0.25_d0.05": {
+      "probe_avg_R@10": 29.8218,
+      "heldout_avg_R@10": 29.319,
+      "probe_avg_R@50": 51.1735,
+      "heldout_avg_R@50": 50.9181
+    },
+    "g0.25_d0.1": {
+      "probe_avg_R@10": 30.3604,
+      "heldout_avg_R@10": 29.7156,
+      "probe_avg_R@50": 51.7756,
+      "heldout_avg_R@50": 51.2169
+    },
+    "g0.5_d0": {
+      "probe_avg_R@10": 29.3609,
+      "heldout_avg_R@10": 29.0196,
+      "probe_avg_R@50": 50.9347,
+      "heldout_avg_R@50": 50.154
+    },
+    "g0.5_d0.05": {
+      "probe_avg_R@10": 29.3934,
+      "heldout_avg_R@10": 29.2192,
+      "probe_avg_R@50": 51.3682,
+      "heldout_avg_R@50": 50.618
+    },
+    "g0.5_d0.1": {
+      "probe_avg_R@10": 29.8527,
+      "heldout_avg_R@10": 29.7186,
+      "probe_avg_R@50": 51.5711,
+      "heldout_avg_R@50": 50.4914
+    }
+  },
+  "best_on_probe": "g0.25_d0.1",
+  "device": "cuda",
+  "smoke_test": false
+}

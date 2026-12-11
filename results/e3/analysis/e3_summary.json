@@ -1,0 +1,141 @@
+{
+  "variants": [
+    "composed_category",
+    "composed_official",
+    "composed_swap",
+    "composed_with",
+    "image_only",
+    "mixture",
+    "text_only_clean",
+    "text_only_official"
+  ],
+  "overall": [
+    {
+      "variant": "composed_category",
+      "split": "all",
+      "categories": 3,
+      "R@1": 8.6603,
+      "R@5": 19.5978,
+      "R@10": 26.2799,
+      "R@50": 47.0246,
+      "R@100": 56.9149
+    },
+    {
+      "variant": "composed_official",
+      "split": "all",
+      "categories": 3,
+      "R@1": 9.375,
+      "R@5": 21.5259,
+      "R@10": 28.0585,
+      "R@50": 49.1689,
+      "R@100": 59.7906
+    },
+    {
+      "variant": "composed_swap",
+      "split": "all",
+      "categories": 3,
+      "R@1": 9.6244,
+      "R@5": 21.4594,
+      "R@10": 28.1084,
+      "R@50": 49.252,
+      "R@100": 59.2919
+    },
+    {
+      "variant": "composed_with",
+      "split": "all",
+      "categories": 3,
+      "R@1": 9.3916,
+      "R@5": 20.9109,
+      "R@10": 27.7427,
+      "R@50": 49.0193,
+      "R@100": 58.8431
+    },
+    {
+      "variant": "image_only",
+      "split": "all",
+      "categories": 3,
+      "R@1": 0.0997,
+      "R@5": 4.8704,
+      "R@10": 7.7294,
+      "R@50": 16.4395,
+      "R@100": 21.9581
+    },
+    {
+      "variant": "mixture",
+      "split": "all",
+      "categories": 3,
+      "R@1": 0.3491,
+      "R@5": 12.2673,
+      "R@10": 17.9189,
+      "R@50": 32.3305,
+      "R@100": 40.5419
+    },
+    {
+      "variant": "text_only_clean",
+      "split": "all",
+      "categories": 3,
+      "R@1": 6.1835,
+      "R@5": 13.2812,
+      "R@10": 17.4036,
+      "R@50": 34.0093,
+      "R@100": 43.1516
+    },
+    {
+      "variant": "text_only_official",
+      "split": "all",
+      "categories": 3,
+      "R@1": 4.9202,
+      "R@5": 10.4056,
+      "R@10": 14.3285,
+      "R@50": 28.1582,
+      "R@100": 37.367
+    }
+  ],
+  "attribute_deltas": {
+    "composed_category": {
+      "color": -1.7786,
+      "sleeve": -1.7236,
+      "length": -1.9656,
+      "fit": -1.3248,
+      "pattern": -1.986,
+      "material": -3.4024,
+      "neckline": -1.0227
+    },
+    "composed_with": {
+      "color": -0.2437,
+      "sleeve": -0.668,
+      "length": -0.2903,
+      "fit": -1.4957,
+      "pattern": -0.3735,
+      "material": -1.9969,
+      "neckline": 0.91
+    },
+    "text_only_clean": {
+      "color": -10.9411,
+      "sleeve": -9.9323,
+      "length": -10.0576,
+      "fit": -12.7778,
+      "pattern": -9.3675,
+      "material": -13.1061,
+      "neckline": -8.3688
+    },
+    "image_only": {
+      "color": -21.7743,
+      "sleeve": -18.9205,
+      "length": -19.3006,
+      "fit": -16.7094,
+      "pattern": -20.6714,
+      "material": -26.2174,
+      "neckline": -16.1792
+    },
+    "mixture": {
+      "color": -10.6541,
+      "sleeve": -9.4586,
+      "length": -10.0577,
+      "fit": -7.7778,
+      "pattern": -9.6702,
+      "material": -11.902,
+      "neckline": -5.5402
+    }
+  }
+}

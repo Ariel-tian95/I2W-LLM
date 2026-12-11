@@ -1,0 +1,177 @@
+torch: 2.11.0+cpu | cuda: False
+安装 ['einops_exts', 'ftfy', 'braceexpand']
+代码根目录: /kaggle/input/datasets/arieltian95/i2w-experiment-code/i2w_code
+manifest: /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz
+
+$ /usr/bin/python3 -u /kaggle/working/cir/repro/probe_data_sources.py --work-dir /kaggle/working/probe --manifest /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz
+======================================================================
+[1/4] 拉官方标注（GitHub）
+  [标注] captions/cap.dress.val.json OK
+  [标注] captions/cap.shirt.val.json OK
+  [标注] captions/cap.toptee.val.json OK
+  [标注] image_splits/split.dress.val.json OK
+  [标注] image_splits/split.shirt.val.json OK
+  [标注] image_splits/split.toptee.val.json OK
+  [标注] image_url/asin2url.dress.txt OK
+  [标注] image_url/asin2url.shirt.txt OK
+  [标注] image_url/asin2url.toptee.txt OK
+  [标注] dress: 查询 2017，图库 3817，唯一图 3817
+  [标注] shirt: 查询 2038，图库 6346，唯一图 6346
+  [标注] toptee: 查询 1961，图库 5373，唯一图 5373
+  必需图片 ID 合计: 15415  （官方应为 15,415）
+
+[2/4] 读取成员 B 的审计指纹
+  manifest 记录: 15415 张，覆盖必需 ID: 15415
+
+[3/4] 获取镜像文件
+  下载 https://huggingface.co/datasets/Physicsmile/WISER/resolve/main/fashion-iq.7z
+    0.54/0.98 GB  108.2 MB/s
+  下载完成 0.98 GB，耗时 8s
+  SHA256 06b4542d89b5e3b0…  与发布页一致: True
+
+[4/4] 解压（镜像里的图片在第二层）并比对
+  解压 fashion-iq.7z …
+  第一层解压完成，耗时 71s
+  展开嵌套归档第 1 层：3 个
+    images.tar.gz  (26s)
+    captions-20220326T130604Z-001.zip  (0s)
+    image_splits-20220326T130551Z-001.zip  (0s)
+  共找到图片 74381 张，扩展名分布 {'.png': 74381}
+  嵌套归档: ['images.tar.gz', 'captions-20220326T130604Z-001.zip', 'image_splits-20220326T130551Z-001.zip']
+  样例路径: ['images.tar.gz__extracted/images/245600258X.png', 'images.tar.gz__extracted/images/978980539X.png', 'images.tar.gz__extracted/images/9789812442.png']
+  镜像覆盖必需 ID: 15415/15415（缺 0）
+    比对 2000/15415  尺寸一致 2000  不一致 0
+    比对 4000/15415  尺寸一致 4000  不一致 0
+    比对 6000/15415  尺寸一致 6000  不一致 0
+    比对 8000/15415  尺寸一致 8000  不一致 0
+    比对 10000/15415  尺寸一致 10000  不一致 0
+    比对 12000/15415  尺寸一致 12000  不一致 0
+    比对 14000/15415  尺寸一致 14000  不一致 0
+
+======================================================================
+尺寸完全一致: 15415/15415
+  其中仅色彩模式不同: 9（宽高完全相同，转 RGB 后像素一致，不算差异）
+尺寸不一致  : 0
+无法解码    : 0
+逐字节相同  : 0（只有镜像本身是 PNG 时才可能 >0）
+
+结论: 镜像与审计集在尺寸维度上完全一致 —— 可以用镜像，报告里写明图片来源与校验方式
+
+报告已写入 /kaggle/working/probe/probe_report.json
+
+$ /usr/bin/python3 -u /kaggle/working/cir/repro/prepare_data.py --work-dir /kaggle/working/probe --manifest /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz --out /kaggle/working/fashion-iq
+[门禁] probe 结论: match_on_dimensions
+
+[1/4] 拉官方标注
+  [标注] captions/cap.dress.val.json OK
+  [标注] captions/cap.shirt.val.json OK
+  [标注] captions/cap.toptee.val.json OK
+  [标注] image_splits/split.dress.val.json OK
+  [标注] image_splits/split.shirt.val.json OK
+  [标注] image_splits/split.toptee.val.json OK
+  [标注] image_url/asin2url.dress.txt OK
+  [标注] image_url/asin2url.shirt.txt OK
+  [标注] image_url/asin2url.toptee.txt OK
+  [标注] dress: 查询 2017，图库 3817，唯一图 3817
+  [标注] shirt: 查询 2038，图库 6346，唯一图 6346
+  [标注] toptee: 查询 1961，图库 5373，唯一图 5373
+  必需图片 ID: 15415
+  manifest 覆盖: 15415/15415
+
+[2/4] 准备镜像归档
+  复用已下载的 /kaggle/working/probe/fashion-iq.7z（0.98 GB）
+  SHA256 与发布页一致: True
+
+[3/4] 解压镜像（含嵌套归档）
+  复用已解压的 raw/
+  共找到图片 74381 张，扩展名分布 {'.png': 74381}
+  覆盖必需 ID 15415/15415
+
+[4/4] 转存为 PNG（官方加载器写死 .png）
+    2000/15415  复制 0  重编码 2000  失败 0  23s
+    4000/15415  复制 0  重编码 4000  失败 0  47s
+    6000/15415  复制 0  重编码 6000  失败 0  71s
+    8000/15415  复制 0  重编码 8000  失败 0  96s
+    10000/15415  复制 0  重编码 10000  失败 0  121s
+    12000/15415  复制 0  重编码 12000  失败 0  145s
+    14000/15415  复制 0  重编码 14000  失败 0  169s
+  完成：新写 15415 张（复制 0 / 重编码 15415），跳过已存在 0 张，失败 0，耗时 186s
+  标注已写入 /kaggle/working/fashion-iq/fashion-iq/json 与 /kaggle/working/fashion-iq/fashion-iq/image_splits
+
+[自检] 重新打开每张 PNG，核对尺寸与色彩模式
+  核对 15415 张：符合 15415，不符 0，打不开 0
+  images/ 共 15415 个 PNG，1.553 GB
+
+数据集根目录: /kaggle/working/fashion-iq
+  挂到 notebook 后，第 3 格应该能把 DATA_ROOT 自动定位到上面这一行
+
+报告已写入 /kaggle/working/fashion-iq/prepare_report.json
+DATA_ROOT: /kaggle/working/fashion-iq/fashion-iq
+
+$ /usr/bin/python3 -u /kaggle/working/cir/repro/preflight.py --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --out /kaggle/working/phase2_smoke_out/preflight.json
+数据根目录: /kaggle/working/fashion-iq/fashion-iq
+图片目录  : /kaggle/working/fashion-iq/fashion-iq/images
+检查点    : /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt
+
+类别          查询      图库     唯一图    缺图    不可解码  状态
+dress     2017    3817    3817     0       0  OK
+shirt     2038    6346    6346     0       0  OK
+toptee    1961    5373    5373     0       0  OK
+
+检查点 epoch=30 size=2.53GB sha256=155bb110234bc6aaba60045173eb6bfce402928ad288ba5188dbe13c46676eb4
+
+查询总数 6016，与官方一致。
+
+结论: 可以开始评估
+检查报告已写入 /kaggle/working/phase2_smoke_out/preflight.json
+
+$ /usr/bin/python3 -u /kaggle/working/cir/repro/reproduce.py --repo /kaggle/working/cir/repo --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --categories shirt --max-queries 32 --max-gallery 256 --batch-size 16 --workers 2 --device cpu --out /kaggle/working/phase2_smoke_out/baseline_smoke
+/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # noqa: F401
+从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt
+/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+[shirt] 图库 256 张 / 查询 32 条
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+    图库编码 160/256  0.7 img/s
+    图库编码 256/256  0.7 img/s
+    R@10=78.12  R@50=100.00  R@1=40.62  （图库 381s / 查询 56s）
+
+==================================================================
+           R@10(paper)  R@10(repro)      Δ  R@50(paper)  R@50(repro)      Δ
+==================================================================
+[注意] 这是自检运行（max-queries / max-gallery 非 0），数字不能写进报告。
+结果已写入 /kaggle/working/phase2_smoke_out/baseline_smoke/summary.json，总耗时 437.1s
+
+$ /usr/bin/python3 -u /kaggle/working/cir/experiments/phase2_probes.py --repo /kaggle/working/cir/repo --repro /kaggle/working/cir/repro --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --out /kaggle/working/phase2_smoke_out/probes_smoke --categories shirt --max-queries 32 --max-gallery 256 --probe both --scales 1,4 --alphas 0,1 --splits all --device cpu --batch-size 16 --workers 2
+/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # noqa: F401
+从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt
+/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+指标函数: src.eval_utils.get_metrics_fashion
+
+[shirt] 图库 256 / 查询 32
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+    图库编码 160/256  0.7 img/s
+    图库编码 256/256  0.7 img/s
+  图库编码完成 385s
+  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---
+  [gate] shirt/all s=1: R@1=40.62 R@10=78.12 R@50=100.00 | 32 q / 256 g | 57s
+  [gate] shirt/all s=4: R@1=25.00 R@10=65.62 R@50=90.62 | 32 q / 256 g | 56s
+  --- IVS alpha 扫描 ---
+  [ivs] shirt/all alpha=0: R@1=25.00 R@10=59.38 R@50=87.50 | 32 q / 256 g | 56s
+  [ivs] shirt/all alpha=1: R@1=40.62 R@10=78.12 R@50=100.00 | 32 q / 256 g | 56s
+
+结果: /kaggle/working/phase2_smoke_out/probes_smoke/probe_metrics.csv (4 行)
+
+CPU 冒烟完成
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 301437 bytes to __results__.html

@@ -1,0 +1,441 @@
+{
+  "baseline": {
+    "paper": "Context-I2W: Mapping Images to Context-dependent Words for Accurate Zero-Shot Composed Image Retrieval (AAAI 2024), Table 4",
+    "paper_table4": {
+      "dress": {
+        "R@10": 23.1,
+        "R@50": 45.3
+      },
+      "shirt": {
+        "R@10": 29.7,
+        "R@50": 48.6
+      },
+      "toptee": {
+        "R@10": 30.6,
+        "R@50": 52.9
+      },
+      "average": {
+        "R@10": 27.8,
+        "R@50": 48.9
+      }
+    },
+    "checkpoint": {
+      "path": "/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt",
+      "epoch": 30,
+      "size_bytes": 2532409369
+    },
+    "metric_function": "src.eval_utils.get_metrics_fashion",
+    "environment": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "cuda": "13.0",
+      "gpu": "Tesla T4"
+    },
+    "config": {
+      "batch_size": 64,
+      "workers": 4,
+      "device": "cuda",
+      "middle_dim": 512,
+      "n_layer": 2
+    },
+    "categories": {
+      "dress": {
+        "category": "dress",
+        "queries": 2017,
+        "gallery": 3817,
+        "split_token": 49405,
+        "metrics": {
+          "R@1": 6.1477,
+          "R@5": 17.0055,
+          "R@10": 23.649,
+          "R@50": 45.8106,
+          "R@100": 57.1641
+        },
+        "target_rank_mean": 322.67,
+        "target_rank_median": 66,
+        "seconds": {
+          "gallery": 174.3,
+          "queries": 113.6,
+          "metrics": 3.5
+        },
+        "smoke_test": false
+      },
+      "shirt": {
+        "category": "shirt",
+        "queries": 2038,
+        "gallery": 6346,
+        "split_token": 49405,
+        "metrics": {
+          "R@1": 10.6477,
+          "R@5": 22.6202,
+          "R@10": 29.8332,
+          "R@50": 48.8714,
+          "R@100": 58.8813
+        },
+        "target_rank_mean": 463.59,
+        "target_rank_median": 54,
+        "seconds": {
+          "gallery": 294.7,
+          "queries": 115.0,
+          "metrics": 6.0
+        },
+        "smoke_test": false
+      },
+      "toptee": {
+        "category": "toptee",
+        "queries": 1961,
+        "gallery": 5373,
+        "split_token": 49405,
+        "metrics": {
+          "R@1": 11.3717,
+          "R@5": 25.0382,
+          "R@10": 30.7496,
+          "R@50": 52.9322,
+          "R@100": 63.437
+        },
+        "target_rank_mean": 311.75,
+        "target_rank_median": 43,
+        "seconds": {
+          "gallery": 250.3,
+          "queries": 110.7,
+          "metrics": 4.8
+        },
+        "smoke_test": false
+      }
+    },
+    "average": {
+      "R@10": 28.08,
+      "R@50": 49.2
+    },
+    "comparison": {
+      "dress": {
+        "paper_R@10": 23.1,
+        "repro_R@10": 23.649,
+        "diff_R@10": 0.55,
+        "paper_R@50": 45.3,
+        "repro_R@50": 45.8106,
+        "diff_R@50": 0.51
+      },
+      "shirt": {
+        "paper_R@10": 29.7,
+        "repro_R@10": 29.8332,
+        "diff_R@10": 0.13,
+        "paper_R@50": 48.6,
+        "repro_R@50": 48.8714,
+        "diff_R@50": 0.27
+      },
+      "toptee": {
+        "paper_R@10": 30.6,
+        "repro_R@10": 30.7496,
+        "diff_R@10": 0.15,
+        "paper_R@50": 52.9,
+        "repro_R@50": 52.9322,
+        "diff_R@50": 0.03
+      },
+      "average": {
+        "paper_R@10": 27.8,
+        "repro_R@10": 28.08,
+        "diff_R@10": 0.28,
+        "paper_R@50": 48.9,
+        "repro_R@50": 49.2,
+        "diff_R@50": 0.3
+      }
+    },
+    "elapsed_seconds": 1076.5,
+    "smoke_test": false
+  },
+  "probe": {
+    "best_on_probe": {
+      "gate/dress": {
+        "selected_on": "probe (even)",
+        "label": "s=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 1009.0,
+          "R@1": 7.0367,
+          "R@5": 17.0466,
+          "R@10": 24.4797,
+          "R@50": 44.995,
+          "rank_mean": 331.87
+        },
+        "heldout": {
+          "queries": 1008.0,
+          "R@1": 5.2579,
+          "R@5": 16.9643,
+          "R@10": 22.8175,
+          "R@50": 46.627,
+          "rank_mean": 313.47
+        }
+      },
+      "gate/shirt": {
+        "selected_on": "probe (even)",
+        "label": "s=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 1019.0,
+          "R@1": 10.893,
+          "R@5": 22.473,
+          "R@10": 29.735,
+          "R@50": 48.9696,
+          "rank_mean": 447.86
+        },
+        "heldout": {
+          "queries": 1019.0,
+          "R@1": 10.4024,
+          "R@5": 22.7674,
+          "R@10": 29.9313,
+          "R@50": 48.7733,
+          "rank_mean": 479.33
+        }
+      },
+      "gate/toptee": {
+        "selected_on": "probe (even)",
+        "label": "s=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 981.0,
+          "R@1": 11.7227,
+          "R@5": 24.261,
+          "R@10": 30.7849,
+          "R@50": 52.3955,
+          "rank_mean": 308.66
+        },
+        "heldout": {
+          "queries": 980.0,
+          "R@1": 11.0204,
+          "R@5": 25.8163,
+          "R@10": 30.7143,
+          "R@50": 53.4694,
+          "rank_mean": 314.84
+        }
+      },
+      "ivs/dress": {
+        "selected_on": "probe (even)",
+        "label": "alpha=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 1009.0,
+          "R@1": 7.0367,
+          "R@5": 17.0466,
+          "R@10": 24.4797,
+          "R@50": 44.995,
+          "rank_mean": 331.87
+        },
+        "heldout": {
+          "queries": 1008.0,
+          "R@1": 5.2579,
+          "R@5": 16.9643,
+          "R@10": 22.8175,
+          "R@50": 46.627,
+          "rank_mean": 313.47
+        }
+      },
+      "ivs/shirt": {
+        "selected_on": "probe (even)",
+        "label": "alpha=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 1019.0,
+          "R@1": 10.893,
+          "R@5": 22.473,
+          "R@10": 29.735,
+          "R@50": 48.9696,
+          "rank_mean": 447.86
+        },
+        "heldout": {
+          "queries": 1019.0,
+          "R@1": 10.4024,
+          "R@5": 22.7674,
+          "R@10": 29.9313,
+          "R@50": 48.7733,
+          "rank_mean": 479.33
+        }
+      },
+      "ivs/toptee": {
+        "selected_on": "probe (even)",
+        "label": "alpha=1",
+        "value": 1.0,
+        "probe": {
+          "queries": 981.0,
+          "R@1": 11.7227,
+          "R@5": 24.261,
+          "R@10": 30.7849,
+          "R@50": 52.3955,
+          "rank_mean": 308.66
+        },
+        "heldout": {
+          "queries": 980.0,
+          "R@1": 11.0204,
+          "R@5": 25.8163,
+          "R@10": 30.7143,
+          "R@50": 53.4694,
+          "rank_mean": 314.84
+        }
+      }
+    },
+    "weighted_overall": {
+      "gate/probe/s=1": {
+        "categories": 3,
+        "R@10": 28.315,
+        "R@50": 48.7537,
+        "rank_mean": 363.5831
+      },
+      "gate/probe/s=16": {
+        "categories": 3,
+        "R@10": 17.6803,
+        "R@50": 34.2306,
+        "rank_mean": 647.9318
+      },
+      "gate/probe/s=2": {
+        "categories": 3,
+        "R@10": 26.7531,
+        "R@50": 47.8564,
+        "rank_mean": 380.5002
+      },
+      "gate/probe/s=4": {
+        "categories": 3,
+        "R@10": 24.1941,
+        "R@50": 43.6025,
+        "rank_mean": 445.7444
+      },
+      "gate/probe/s=8": {
+        "categories": 3,
+        "R@10": 20.3058,
+        "R@50": 38.2187,
+        "rank_mean": 554.5215
+      },
+      "gate/heldout/s=1": {
+        "categories": 3,
+        "R@10": 27.8018,
+        "R@50": 49.5843,
+        "rank_mean": 370.1225
+      },
+      "gate/heldout/s=16": {
+        "categories": 3,
+        "R@10": 16.129,
+        "R@50": 32.4576,
+        "rank_mean": 650.6819
+      },
+      "gate/heldout/s=2": {
+        "categories": 3,
+        "R@10": 27.0036,
+        "R@50": 47.8217,
+        "rank_mean": 388.1064
+      },
+      "gate/heldout/s=4": {
+        "categories": 3,
+        "R@10": 23.3455,
+        "R@50": 43.166,
+        "rank_mean": 450.5798
+      },
+      "gate/heldout/s=8": {
+        "categories": 3,
+        "R@10": 19.2883,
+        "R@50": 37.3462,
+        "rank_mean": 556.2102
+      },
+      "gate/all/s=1": {
+        "categories": 3,
+        "R@10": 28.0585,
+        "R@50": 49.1689,
+        "rank_mean": 366.849
+      },
+      "gate/all/s=16": {
+        "categories": 3,
+        "R@10": 16.9049,
+        "R@50": 33.3444,
+        "rank_mean": 649.3052
+      },
+      "gate/all/s=2": {
+        "categories": 3,
+        "R@10": 26.8783,
+        "R@50": 47.8391,
+        "rank_mean": 384.3014
+      },
+      "gate/all/s=4": {
+        "categories": 3,
+        "R@10": 23.7699,
+        "R@50": 43.3843,
+        "rank_mean": 448.1659
+      },
+      "gate/all/s=8": {
+        "categories": 3,
+        "R@10": 19.7972,
+        "R@50": 37.7826,
+        "rank_mean": 555.3657
+      },
+      "ivs/probe/alpha=0": {
+        "categories": 3,
+        "R@10": 19.9734,
+        "R@50": 36.8229,
+        "rank_mean": 568.9072
+      },
+      "ivs/probe/alpha=0.25": {
+        "categories": 3,
+        "R@10": 21.9342,
+        "R@50": 39.9468,
+        "rank_mean": 487.4211
+      },
+      "ivs/probe/alpha=0.5": {
+        "categories": 3,
+        "R@10": 25.1247,
+        "R@50": 45.2974,
+        "rank_mean": 400.2208
+      },
+      "ivs/probe/alpha=1": {
+        "categories": 3,
+        "R@10": 28.315,
+        "R@50": 48.7537,
+        "rank_mean": 363.5831
+      },
+      "ivs/heldout/alpha=0": {
+        "categories": 3,
+        "R@10": 19.3549,
+        "R@50": 36.1157,
+        "rank_mean": 553.303
+      },
+      "ivs/heldout/alpha=0.25": {
+        "categories": 3,
+        "R@10": 21.2837,
+        "R@50": 40.4057,
+        "rank_mean": 473.8025
+      },
+      "ivs/heldout/alpha=0.5": {
+        "categories": 3,
+        "R@10": 24.9751,
+        "R@50": 45.4939,
+        "rank_mean": 394.2066
+      },
+      "ivs/heldout/alpha=1": {
+        "categories": 3,
+        "R@10": 27.8018,
+        "R@50": 49.5843,
+        "rank_mean": 370.1225
+      },
+      "ivs/all/alpha=0": {
+        "categories": 3,
+        "R@10": 19.6642,
+        "R@50": 36.4694,
+        "rank_mean": 561.1061
+      },
+      "ivs/all/alpha=0.25": {
+        "categories": 3,
+        "R@10": 21.609,
+        "R@50": 40.1762,
+        "rank_mean": 480.6176
+      },
+      "ivs/all/alpha=0.5": {
+        "categories": 3,
+        "R@10": 25.0499,
+        "R@50": 45.3956,
+        "rank_mean": 397.2144
+      },
+      "ivs/all/alpha=1": {
+        "categories": 3,
+        "R@10": 28.0585,
+        "R@50": 49.1689,
+        "rank_mean": 366.849
+      }
+    }
+  }
+}

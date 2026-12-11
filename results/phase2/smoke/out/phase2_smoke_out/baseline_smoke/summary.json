@@ -1,0 +1,67 @@
+{
+  "paper": "Context-I2W: Mapping Images to Context-dependent Words for Accurate Zero-Shot Composed Image Retrieval (AAAI 2024), Table 4",
+  "paper_table4": {
+    "dress": {
+      "R@10": 23.1,
+      "R@50": 45.3
+    },
+    "shirt": {
+      "R@10": 29.7,
+      "R@50": 48.6
+    },
+    "toptee": {
+      "R@10": 30.6,
+      "R@50": 52.9
+    },
+    "average": {
+      "R@10": 27.8,
+      "R@50": 48.9
+    }
+  },
+  "checkpoint": {
+    "path": "/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt",
+    "epoch": 30,
+    "size_bytes": 2532409369
+  },
+  "metric_function": "src.eval_utils.get_metrics_fashion",
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.11.0+cpu",
+    "cuda": null,
+    "gpu": "cpu"
+  },
+  "config": {
+    "batch_size": 16,
+    "workers": 2,
+    "device": "cpu",
+    "middle_dim": 512,
+    "n_layer": 2
+  },
+  "categories": {
+    "shirt": {
+      "category": "shirt",
+      "queries": 32,
+      "gallery": 256,
+      "split_token": 49405,
+      "metrics": {
+        "R@1": 40.625,
+        "R@5": 65.625,
+        "R@10": 78.125,
+        "R@50": 100.0,
+        "R@100": 100.0
+      },
+      "target_rank_mean": 8.19,
+      "target_rank_median": 3,
+      "seconds": {
+        "gallery": 381.1,
+        "queries": 56.0,
+        "metrics": 0.0
+      },
+      "smoke_test": true
+    }
+  },
+  "average": {},
+  "comparison": {},
+  "elapsed_seconds": 437.1,
+  "smoke_test": true
+}

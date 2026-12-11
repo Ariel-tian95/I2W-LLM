@@ -1,0 +1,755 @@
+[{"stream_name":"stderr","time":8.044230528,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.044275807,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.044279922,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.044282295,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.647456533,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.647501823,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.647507117,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.64751072,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.774358423,"data":"Python: 3.13.16\n"}
+,{"stream_name":"stdout","time":16.408018498,"data":"torch: 2.11.0+cu130 | cuda: 13.0 | available: True\n"}
+,{"stream_name":"stdout","time":16.437461713,"data":"GPU: Tesla T4 15.6 GB\n"}
+,{"stream_name":"stdout","time":16.469079426,"data":"安装缺失依赖: einops_exts ftfy braceexpand\n"}
+,{"stream_name":"stdout","time":19.764600714,"data":"依赖安装完成\n"}
+,{"stream_name":"stdout","time":21.332648627,"data":"代码根目录: /kaggle/input/datasets/arieltian95/i2w-experiment-code/i2w_code\n"}
+,{"stream_name":"stdout","time":23.919089884,"data":"重新压缩 bpe_simple_vocab_16e6.txt -\u003e bpe_simple_vocab_16e6.txt.gz\n"}
+,{"stream_name":"stdout","time":24.003451663,"data":"重新压缩 image_manifest.csv -\u003e image_manifest.csv.gz\n"}
+,{"stream_name":"stdout","time":24.003489854,"data":"代码已复制到 /kaggle/working/cir\n"}
+,{"stream_name":"stdout","time":24.004130693,"data":"图片指纹: /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz\n"}
+,{"stream_name":"stdout","time":24.016969919,"data":"权重: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt 2.53 GB\n"}
+,{"stream_name":"stdout","time":24.017868835,"data":"\n"}
+,{"stream_name":"stdout","time":24.017892934,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/repro/smoke_checkpoint.py --repo /kaggle/working/cir/repo --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --device cuda\n"}
+,{"stream_name":"stderr","time":24.222827213,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":24.222856745,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":24.425187916,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":24.425218633,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":24.42522302,"data":"\n"}
+,{"stream_name":"stderr","time":24.425226582,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:36: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":24.425253564,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stdout","time":32.512239651,"data":"[1/5] 代码=/kaggle/working/cir/repo\n"}
+,{"stream_name":"stdout","time":32.51251707,"data":"      权重=/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt (2.53 GB)\n"}
+,{"stream_name":"stdout","time":32.716830173,"data":"[1/5] 代码=/kaggle/working/cir/repo\n"}
+,{"stream_name":"stdout","time":32.716864435,"data":"      权重=/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt (2.53 GB)\n"}
+,{"stream_name":"stdout","time":46.827535563,"data":"[2/5] 权重加载 14.3s | epoch=30\n"}
+,{"stream_name":"stdout","time":47.031702016,"data":"[2/5] 权重加载 14.3s | epoch=30\n"}
+,{"stream_name":"stdout","time":318.398530805,"data":"[3/5] CLIP 构造 271.6s | vision_width=1024 embed_dim=768 context=77 vocab=49408\n"}
+,{"stream_name":"stderr","time":318.40967163,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":318.409697861,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stdout","time":318.602547443,"data":"[3/5] CLIP 构造 271.6s | vision_width=1024 embed_dim=768 context=77 vocab=49408\n"}
+,{"stream_name":"stderr","time":318.612324714,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":318.612347762,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":318.612353295,"data":"\n"}
+,{"stream_name":"stderr","time":318.612357515,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":318.612372907,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":328.820856884,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:118: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":328.820894846,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":328.820899369,"data":"  f\"| local_gate={float(adapter.local_gate):.6f} (tanh={float(torch.tanh(adapter.local_gate)):.6f})\")\n"}
+,{"stream_name":"stdout","time":328.850918141,"data":"[4/5] 适配器装载 | missing=0 unexpected=0 | local_gate=0.060785 (tanh=0.060710)\n"}
+,{"stream_name":"stderr","time":329.023454558,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:118: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":329.023491278,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":329.023516204,"data":"  f\"| local_gate={float(adapter.local_gate):.6f} (tanh={float(torch.tanh(adapter.local_gate)):.6f})\")\n"}
+,{"stream_name":"stderr","time":329.02352265,"data":"\n"}
+,{"stream_name":"stderr","time":329.023528004,"data":"/kaggle/working/cir/repro/smoke_checkpoint.py:118: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":329.023546438,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":329.02355044,"data":"  f\"| local_gate={float(adapter.local_gate):.6f} (tanh={float(torch.tanh(adapter.local_gate)):.6f})\")\n"}
+,{"stream_name":"stdout","time":329.053647303,"data":"[4/5] 适配器装载 | missing=0 unexpected=0 | local_gate=0.060785 (tanh=0.060710)\n"}
+,{"stream_name":"stdout","time":333.277485328,"data":"[5/5] composed 前向 4.4s | shape=(2, 768) | replace_id=49405\n"}
+,{"stream_name":"stdout","time":333.277517903,"data":"[OK] 独立自检通过\n"}
+,{"stream_name":"stdout","time":333.480396811,"data":"[5/5] composed 前向 4.4s | shape=(2, 768) | replace_id=49405\n"}
+,{"stream_name":"stdout","time":333.480429534,"data":"[OK] 独立自检通过\n"}
+,{"stream_name":"stdout","time":338.851524028,"data":"\n"}
+,{"stream_name":"stdout","time":338.851555396,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/repro/probe_data_sources.py --work-dir /kaggle/working/probe --manifest /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz\n"}
+,{"stream_name":"stdout","time":338.966635451,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":338.966664909,"data":"[1/4] 拉官方标注（GitHub）\n"}
+,{"stream_name":"stdout","time":339.05051604,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":339.050545597,"data":"[1/4] 拉官方标注（GitHub）\n"}
+,{"stream_name":"stdout","time":339.325305035,"data":"  [标注] captions/cap.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":339.52750356,"data":"  [标注] captions/cap.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":339.586041796,"data":"  [标注] captions/cap.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":339.788352896,"data":"  [标注] captions/cap.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":339.845295461,"data":"  [标注] captions/cap.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":340.047559219,"data":"  [标注] captions/cap.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":340.088960207,"data":"  [标注] image_splits/split.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":340.291218861,"data":"  [标注] image_splits/split.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":340.306481189,"data":"  [标注] image_splits/split.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":340.508886628,"data":"  [标注] image_splits/split.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":340.554484638,"data":"  [标注] image_splits/split.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":340.756761925,"data":"  [标注] image_splits/split.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":340.889343846,"data":"  [标注] image_url/asin2url.dress.txt OK\n"}
+,{"stream_name":"stdout","time":341.091580934,"data":"  [标注] image_url/asin2url.dress.txt OK\n"}
+,{"stream_name":"stdout","time":341.206488303,"data":"  [标注] image_url/asin2url.shirt.txt OK\n"}
+,{"stream_name":"stdout","time":341.408909723,"data":"  [标注] image_url/asin2url.shirt.txt OK\n"}
+,{"stream_name":"stdout","time":341.478489891,"data":"  [标注] image_url/asin2url.toptee.txt OK\n"}
+,{"stream_name":"stdout","time":341.483746022,"data":"  [标注] dress: 查询 2017，图库 3817，唯一图 3817\n"}
+,{"stream_name":"stdout","time":341.490290294,"data":"  [标注] shirt: 查询 2038，图库 6346，唯一图 6346\n"}
+,{"stream_name":"stdout","time":341.496103263,"data":"  [标注] toptee: 查询 1961，图库 5373，唯一图 5373\n"}
+,{"stream_name":"stdout","time":341.496417249,"data":"  必需图片 ID 合计: 15415  （官方应为 15,415）\n"}
+,{"stream_name":"stdout","time":341.496429416,"data":"\n"}
+,{"stream_name":"stdout","time":341.496433146,"data":"[2/4] 读取成员 B 的审计指纹\n"}
+,{"stream_name":"stdout","time":341.583430012,"data":"  manifest 记录: 15415 张，覆盖必需 ID: 15415\n"}
+,{"stream_name":"stdout","time":341.583456126,"data":"\n"}
+,{"stream_name":"stdout","time":341.58346042,"data":"[3/4] 获取镜像文件\n"}
+,{"stream_name":"stdout","time":341.58346396,"data":"  下载 https://huggingface.co/datasets/Physicsmile/WISER/resolve/main/fashion-iq.7z\n"}
+,{"stream_name":"stdout","time":341.68058156,"data":"  [标注] image_url/asin2url.toptee.txt OK\n"}
+,{"stream_name":"stdout","time":341.680603833,"data":"  [标注] dress: 查询 2017，图库 3817，唯一图 3817\n"}
+,{"stream_name":"stdout","time":341.680613956,"data":"  [标注] shirt: 查询 2038，图库 6346，唯一图 6346\n"}
+,{"stream_name":"stdout","time":341.680616586,"data":"  [标注] toptee: 查询 1961，图库 5373，唯一图 5373\n"}
+,{"stream_name":"stdout","time":341.680619094,"data":"  必需图片 ID 合计: 15415  （官方应为 15,415）\n"}
+,{"stream_name":"stdout","time":341.680621725,"data":"\n"}
+,{"stream_name":"stdout","time":341.680641232,"data":"[2/4] 读取成员 B 的审计指纹\n"}
+,{"stream_name":"stdout","time":341.680645225,"data":"  manifest 记录: 15415 张，覆盖必需 ID: 15415\n"}
+,{"stream_name":"stdout","time":341.680649181,"data":"\n"}
+,{"stream_name":"stdout","time":341.680652529,"data":"[3/4] 获取镜像文件\n"}
+,{"stream_name":"stdout","time":341.680656406,"data":"  下载 https://huggingface.co/datasets/Physicsmile/WISER/resolve/main/fashion-iq.7z\n"}
+,{"stream_name":"stdout","time":346.10483361,"data":"    0.54/0.98 GB  118.7 MB/s\n"}
+,{"stream_name":"stdout","time":346.307539177,"data":"    0.54/0.98 GB  118.7 MB/s\n"}
+,{"stream_name":"stdout","time":348.592425525,"data":"  下载完成 0.98 GB，耗时 7s\n"}
+,{"stream_name":"stdout","time":348.796388047,"data":"  下载完成 0.98 GB，耗时 7s\n"}
+,{"stream_name":"stdout","time":351.212629325,"data":"  SHA256 06b4542d89b5e3b0…  与发布页一致: True\n"}
+,{"stream_name":"stdout","time":351.212808598,"data":"\n"}
+,{"stream_name":"stdout","time":351.212832959,"data":"[4/4] 解压（镜像里的图片在第二层）并比对\n"}
+,{"stream_name":"stdout","time":351.212845796,"data":"  解压 fashion-iq.7z …\n"}
+,{"stream_name":"stdout","time":351.414787693,"data":"  SHA256 06b4542d89b5e3b0…  与发布页一致: True\n"}
+,{"stream_name":"stdout","time":351.414814281,"data":"\n"}
+,{"stream_name":"stdout","time":351.414819359,"data":"[4/4] 解压（镜像里的图片在第二层）并比对\n"}
+,{"stream_name":"stdout","time":351.414823942,"data":"  解压 fashion-iq.7z …\n"}
+,{"stream_name":"stdout","time":412.692204952,"data":"  第一层解压完成，耗时 61s\n"}
+,{"stream_name":"stdout","time":412.692749971,"data":"  展开嵌套归档第 1 层：3 个\n"}
+,{"stream_name":"stdout","time":412.898065868,"data":"  第一层解压完成，耗时 61s\n"}
+,{"stream_name":"stdout","time":412.898100744,"data":"  展开嵌套归档第 1 层：3 个\n"}
+,{"stream_name":"stdout","time":435.823930674,"data":"    images.tar.gz  (23s)\n"}
+,{"stream_name":"stdout","time":435.869608421,"data":"    image_splits-20220326T130551Z-001.zip  (0s)\n"}
+,{"stream_name":"stdout","time":435.891261768,"data":"    captions-20220326T130604Z-001.zip  (0s)\n"}
+,{"stream_name":"stdout","time":436.02677507,"data":"    images.tar.gz  (23s)\n"}
+,{"stream_name":"stdout","time":436.026807674,"data":"    image_splits-20220326T130551Z-001.zip  (0s)\n"}
+,{"stream_name":"stdout","time":436.026815395,"data":"    captions-20220326T130604Z-001.zip  (0s)\n"}
+,{"stream_name":"stdout","time":439.007710851,"data":"  共找到图片 74381 张，扩展名分布 {'.png': 74381}\n"}
+,{"stream_name":"stdout","time":439.007754056,"data":"  嵌套归档: ['images.tar.gz', 'image_splits-20220326T130551Z-001.zip', 'captions-20220326T130604Z-001.zip']\n"}
+,{"stream_name":"stdout","time":439.007760153,"data":"  样例路径: ['images.tar.gz__extracted/images/245600258X.png', 'images.tar.gz__extracted/images/978980539X.png', 'images.tar.gz__extracted/images/9789812442.png']\n"}
+,{"stream_name":"stdout","time":439.022223137,"data":"  镜像覆盖必需 ID: 15415/15415（缺 0）\n"}
+,{"stream_name":"stdout","time":439.21040573,"data":"  共找到图片 74381 张，扩展名分布 {'.png': 74381}\n"}
+,{"stream_name":"stdout","time":439.210434188,"data":"  嵌套归档: ['images.tar.gz', 'image_splits-20220326T130551Z-001.zip', 'captions-20220326T130604Z-001.zip']\n"}
+,{"stream_name":"stdout","time":439.210437614,"data":"  样例路径: ['images.tar.gz__extracted/images/245600258X.png', 'images.tar.gz__extracted/images/978980539X.png', 'images.tar.gz__extracted/images/9789812442.png']\n"}
+,{"stream_name":"stdout","time":439.21044055,"data":"  镜像覆盖必需 ID: 15415/15415（缺 0）\n"}
+,{"stream_name":"stdout","time":441.527782908,"data":"    比对 2000/15415  尺寸一致 2000  不一致 0\n"}
+,{"stream_name":"stdout","time":441.729909874,"data":"    比对 2000/15415  尺寸一致 2000  不一致 0\n"}
+,{"stream_name":"stdout","time":444.403683351,"data":"    比对 4000/15415  尺寸一致 4000  不一致 0\n"}
+,{"stream_name":"stdout","time":444.610505232,"data":"    比对 4000/15415  尺寸一致 4000  不一致 0\n"}
+,{"stream_name":"stdout","time":447.244395607,"data":"    比对 6000/15415  尺寸一致 6000  不一致 0\n"}
+,{"stream_name":"stdout","time":447.446834428,"data":"    比对 6000/15415  尺寸一致 6000  不一致 0\n"}
+,{"stream_name":"stdout","time":449.968290604,"data":"    比对 8000/15415  尺寸一致 8000  不一致 0\n"}
+,{"stream_name":"stdout","time":450.170907446,"data":"    比对 8000/15415  尺寸一致 8000  不一致 0\n"}
+,{"stream_name":"stdout","time":452.711424418,"data":"    比对 10000/15415  尺寸一致 10000  不一致 0\n"}
+,{"stream_name":"stdout","time":452.913996354,"data":"    比对 10000/15415  尺寸一致 10000  不一致 0\n"}
+,{"stream_name":"stdout","time":455.315955184,"data":"    比对 12000/15415  尺寸一致 12000  不一致 0\n"}
+,{"stream_name":"stdout","time":455.518450884,"data":"    比对 12000/15415  尺寸一致 12000  不一致 0\n"}
+,{"stream_name":"stdout","time":458.01419235,"data":"    比对 14000/15415  尺寸一致 14000  不一致 0\n"}
+,{"stream_name":"stdout","time":458.216831714,"data":"    比对 14000/15415  尺寸一致 14000  不一致 0\n"}
+,{"stream_name":"stdout","time":459.843882844,"data":"\n"}
+,{"stream_name":"stdout","time":459.843911339,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":459.843917377,"data":"尺寸完全一致: 15415/15415\n"}
+,{"stream_name":"stdout","time":459.843922682,"data":"  其中仅色彩模式不同: 9（宽高完全相同，转 RGB 后像素一致，不算差异）\n"}
+,{"stream_name":"stdout","time":459.843927322,"data":"尺寸不一致  : 0\n"}
+,{"stream_name":"stdout","time":459.843931672,"data":"无法解码    : 0\n"}
+,{"stream_name":"stdout","time":459.843935811,"data":"逐字节相同  : 0（只有镜像本身是 PNG 时才可能 \u003e0）\n"}
+,{"stream_name":"stdout","time":459.84395151,"data":"\n"}
+,{"stream_name":"stdout","time":459.843954937,"data":"结论: 镜像与审计集在尺寸维度上完全一致 —— 可以用镜像，报告里写明图片来源与校验方式\n"}
+,{"stream_name":"stdout","time":459.844191092,"data":"\n"}
+,{"stream_name":"stdout","time":459.844205615,"data":"报告已写入 /kaggle/working/probe/probe_report.json\n"}
+,{"stream_name":"stdout","time":460.004471349,"data":"\n"}
+,{"stream_name":"stdout","time":460.00450282,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":460.004507279,"data":"尺寸完全一致: 15415/15415\n"}
+,{"stream_name":"stdout","time":460.004512092,"data":"  其中仅色彩模式不同: 9（宽高完全相同，转 RGB 后像素一致，不算差异）\n"}
+,{"stream_name":"stdout","time":460.004515996,"data":"尺寸不一致  : 0\n"}
+,{"stream_name":"stdout","time":460.004519895,"data":"无法解码    : 0\n"}
+,{"stream_name":"stdout","time":460.004523633,"data":"逐字节相同  : 0（只有镜像本身是 PNG 时才可能 \u003e0）\n"}
+,{"stream_name":"stdout","time":460.004527967,"data":"\n"}
+,{"stream_name":"stdout","time":460.004530988,"data":"结论: 镜像与审计集在尺寸维度上完全一致 —— 可以用镜像，报告里写明图片来源与校验方式\n"}
+,{"stream_name":"stdout","time":460.00453529,"data":"\n"}
+,{"stream_name":"stdout","time":460.00453879,"data":"报告已写入 /kaggle/working/probe/probe_report.json\n"}
+,{"stream_name":"stdout","time":460.004542479,"data":"\n"}
+,{"stream_name":"stdout","time":460.004546341,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/repro/prepare_data.py --work-dir /kaggle/working/probe --manifest /kaggle/working/cir/data/fashion_iq/image_manifest.csv.gz --out /kaggle/working/fashion-iq\n"}
+,{"stream_name":"stdout","time":460.124423479,"data":"[门禁] probe 结论: match_on_dimensions\n"}
+,{"stream_name":"stdout","time":460.124452376,"data":"\n"}
+,{"stream_name":"stdout","time":460.124456724,"data":"[1/4] 拉官方标注\n"}
+,{"stream_name":"stdout","time":460.124460495,"data":"  [标注] captions/cap.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124463864,"data":"  [标注] captions/cap.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124708112,"data":"  [标注] captions/cap.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124723504,"data":"  [标注] image_splits/split.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124728601,"data":"  [标注] image_splits/split.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124732933,"data":"  [标注] image_splits/split.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":460.124737666,"data":"  [标注] image_url/asin2url.dress.txt OK\n"}
+,{"stream_name":"stdout","time":460.124742367,"data":"  [标注] image_url/asin2url.shirt.txt OK\n"}
+,{"stream_name":"stdout","time":460.124746422,"data":"  [标注] image_url/asin2url.toptee.txt OK\n"}
+,{"stream_name":"stdout","time":460.131109232,"data":"  [标注] dress: 查询 2017，图库 3817，唯一图 3817\n"}
+,{"stream_name":"stdout","time":460.138297692,"data":"  [标注] shirt: 查询 2038，图库 6346，唯一图 6346\n"}
+,{"stream_name":"stdout","time":460.144158017,"data":"  [标注] toptee: 查询 1961，图库 5373，唯一图 5373\n"}
+,{"stream_name":"stdout","time":460.144516066,"data":"  必需图片 ID: 15415\n"}
+,{"stream_name":"stdout","time":460.230459606,"data":"  manifest 覆盖: 15415/15415\n"}
+,{"stream_name":"stdout","time":460.230499088,"data":"\n"}
+,{"stream_name":"stdout","time":460.230503554,"data":"[2/4] 准备镜像归档\n"}
+,{"stream_name":"stdout","time":460.230507105,"data":"  复用已下载的 /kaggle/working/probe/fashion-iq.7z（0.98 GB）\n"}
+,{"stream_name":"stdout","time":460.327003487,"data":"[门禁] probe 结论: match_on_dimensions\n"}
+,{"stream_name":"stdout","time":460.327034557,"data":"\n"}
+,{"stream_name":"stdout","time":460.327038951,"data":"[1/4] 拉官方标注\n"}
+,{"stream_name":"stdout","time":460.327042701,"data":"  [标注] captions/cap.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327056084,"data":"  [标注] captions/cap.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327060134,"data":"  [标注] captions/cap.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327064277,"data":"  [标注] image_splits/split.dress.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327068227,"data":"  [标注] image_splits/split.shirt.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327072371,"data":"  [标注] image_splits/split.toptee.val.json OK\n"}
+,{"stream_name":"stdout","time":460.327076451,"data":"  [标注] image_url/asin2url.dress.txt OK\n"}
+,{"stream_name":"stdout","time":460.327079968,"data":"  [标注] image_url/asin2url.shirt.txt OK\n"}
+,{"stream_name":"stdout","time":460.327083429,"data":"  [标注] image_url/asin2url.toptee.txt OK\n"}
+,{"stream_name":"stdout","time":460.327086835,"data":"  [标注] dress: 查询 2017，图库 3817，唯一图 3817\n"}
+,{"stream_name":"stdout","time":460.327090407,"data":"  [标注] shirt: 查询 2038，图库 6346，唯一图 6346\n"}
+,{"stream_name":"stdout","time":460.327093971,"data":"  [标注] toptee: 查询 1961，图库 5373，唯一图 5373\n"}
+,{"stream_name":"stdout","time":460.327097542,"data":"  必需图片 ID: 15415\n"}
+,{"stream_name":"stdout","time":460.327104441,"data":"  manifest 覆盖: 15415/15415\n"}
+,{"stream_name":"stdout","time":460.327107968,"data":"\n"}
+,{"stream_name":"stdout","time":460.327110259,"data":"[2/4] 准备镜像归档\n"}
+,{"stream_name":"stdout","time":460.327112641,"data":"  复用已下载的 /kaggle/working/probe/fashion-iq.7z（0.98 GB）\n"}
+,{"stream_name":"stdout","time":462.873853972,"data":"  SHA256 与发布页一致: True\n"}
+,{"stream_name":"stdout","time":462.873886375,"data":"\n"}
+,{"stream_name":"stdout","time":462.87389081,"data":"[3/4] 解压镜像（含嵌套归档）\n"}
+,{"stream_name":"stdout","time":462.8738946,"data":"  复用已解压的 raw/\n"}
+,{"stream_name":"stdout","time":463.076601375,"data":"  SHA256 与发布页一致: True\n"}
+,{"stream_name":"stdout","time":463.076632175,"data":"\n"}
+,{"stream_name":"stdout","time":463.076636614,"data":"[3/4] 解压镜像（含嵌套归档）\n"}
+,{"stream_name":"stdout","time":463.076640838,"data":"  复用已解压的 raw/\n"}
+,{"stream_name":"stdout","time":466.011403259,"data":"  共找到图片 74381 张，扩展名分布 {'.png': 74381}\n"}
+,{"stream_name":"stdout","time":466.030494808,"data":"  覆盖必需 ID 15415/15415\n"}
+,{"stream_name":"stdout","time":466.030513838,"data":"\n"}
+,{"stream_name":"stdout","time":466.030517727,"data":"[4/4] 转存为 PNG（官方加载器写死 .png）\n"}
+,{"stream_name":"stdout","time":466.214135108,"data":"  共找到图片 74381 张，扩展名分布 {'.png': 74381}\n"}
+,{"stream_name":"stdout","time":466.214160977,"data":"  覆盖必需 ID 15415/15415\n"}
+,{"stream_name":"stdout","time":466.214165465,"data":"\n"}
+,{"stream_name":"stdout","time":466.214168998,"data":"[4/4] 转存为 PNG（官方加载器写死 .png）\n"}
+,{"stream_name":"stdout","time":485.599365848,"data":"    2000/15415  复制 0  重编码 2000  失败 0  20s\n"}
+,{"stream_name":"stdout","time":485.806385768,"data":"    2000/15415  复制 0  重编码 2000  失败 0  20s\n"}
+,{"stream_name":"stdout","time":506.699240262,"data":"    4000/15415  复制 0  重编码 4000  失败 0  41s\n"}
+,{"stream_name":"stdout","time":506.901799905,"data":"    4000/15415  复制 0  重编码 4000  失败 0  41s\n"}
+,{"stream_name":"stdout","time":527.191078664,"data":"    6000/15415  复制 0  重编码 6000  失败 0  61s\n"}
+,{"stream_name":"stdout","time":527.397690762,"data":"    6000/15415  复制 0  重编码 6000  失败 0  61s\n"}
+,{"stream_name":"stdout","time":548.642872813,"data":"    8000/15415  复制 0  重编码 8000  失败 0  83s\n"}
+,{"stream_name":"stdout","time":548.845293207,"data":"    8000/15415  复制 0  重编码 8000  失败 0  83s\n"}
+,{"stream_name":"stdout","time":569.673040568,"data":"    10000/15415  复制 0  重编码 10000  失败 0  104s\n"}
+,{"stream_name":"stdout","time":569.879470851,"data":"    10000/15415  复制 0  重编码 10000  失败 0  104s\n"}
+,{"stream_name":"stdout","time":589.695727048,"data":"    12000/15415  复制 0  重编码 12000  失败 0  124s\n"}
+,{"stream_name":"stdout","time":589.898415429,"data":"    12000/15415  复制 0  重编码 12000  失败 0  124s\n"}
+,{"stream_name":"stdout","time":609.808981465,"data":"    14000/15415  复制 0  重编码 14000  失败 0  144s\n"}
+,{"stream_name":"stdout","time":610.013621968,"data":"    14000/15415  复制 0  重编码 14000  失败 0  144s\n"}
+,{"stream_name":"stdout","time":625.107662053,"data":"  完成：新写 15415 张（复制 0 / 重编码 15415），跳过已存在 0 张，失败 0，耗时 159s\n"}
+,{"stream_name":"stdout","time":625.109202974,"data":"  标注已写入 /kaggle/working/fashion-iq/fashion-iq/json 与 /kaggle/working/fashion-iq/fashion-iq/image_splits\n"}
+,{"stream_name":"stdout","time":625.109222047,"data":"\n"}
+,{"stream_name":"stdout","time":625.109232449,"data":"[自检] 重新打开每张 PNG，核对尺寸与色彩模式\n"}
+,{"stream_name":"stdout","time":625.310058701,"data":"  完成：新写 15415 张（复制 0 / 重编码 15415），跳过已存在 0 张，失败 0，耗时 159s\n"}
+,{"stream_name":"stdout","time":625.310087895,"data":"  标注已写入 /kaggle/working/fashion-iq/fashion-iq/json 与 /kaggle/working/fashion-iq/fashion-iq/image_splits\n"}
+,{"stream_name":"stdout","time":625.310094027,"data":"\n"}
+,{"stream_name":"stdout","time":625.310098297,"data":"[自检] 重新打开每张 PNG，核对尺寸与色彩模式\n"}
+,{"stream_name":"stdout","time":672.592781054,"data":"  核对 15415 张：符合 15415，不符 0，打不开 0\n"}
+,{"stream_name":"stdout","time":672.736985675,"data":"  images/ 共 15415 个 PNG，1.553 GB\n"}
+,{"stream_name":"stdout","time":672.737013901,"data":"\n"}
+,{"stream_name":"stdout","time":672.737019507,"data":"数据集根目录: /kaggle/working/fashion-iq\n"}
+,{"stream_name":"stdout","time":672.73702433,"data":"  挂到 notebook 后，第 3 格应该能把 DATA_ROOT 自动定位到上面这一行\n"}
+,{"stream_name":"stdout","time":672.737167737,"data":"\n"}
+,{"stream_name":"stdout","time":672.737179287,"data":"报告已写入 /kaggle/working/fashion-iq/prepare_report.json\n"}
+,{"stream_name":"stdout","time":672.799203466,"data":"  核对 15415 张：符合 15415，不符 0，打不开 0\n"}
+,{"stream_name":"stdout","time":672.799236433,"data":"  images/ 共 15415 个 PNG，1.553 GB\n"}
+,{"stream_name":"stdout","time":672.79924141,"data":"\n"}
+,{"stream_name":"stdout","time":672.799244801,"data":"数据集根目录: /kaggle/working/fashion-iq\n"}
+,{"stream_name":"stdout","time":672.7992565,"data":"  挂到 notebook 后，第 3 格应该能把 DATA_ROOT 自动定位到上面这一行\n"}
+,{"stream_name":"stdout","time":672.799259632,"data":"\n"}
+,{"stream_name":"stdout","time":672.799262996,"data":"报告已写入 /kaggle/working/fashion-iq/prepare_report.json\n"}
+,{"stream_name":"stdout","time":672.960444938,"data":"DATA_ROOT: /kaggle/working/fashion-iq/fashion-iq\n"}
+,{"stream_name":"stdout","time":672.9612706,"data":"\n"}
+,{"stream_name":"stdout","time":672.961285872,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/repro/preflight.py --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --out /kaggle/working/phase2_out/preflight.json\n"}
+,{"stream_name":"stdout","time":673.057770614,"data":"数据根目录: /kaggle/working/fashion-iq/fashion-iq\n"}
+,{"stream_name":"stdout","time":673.057797702,"data":"图片目录  : /kaggle/working/fashion-iq/fashion-iq/images\n"}
+,{"stream_name":"stdout","time":673.05780408,"data":"检查点    : /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stdout","time":673.05780973,"data":"\n"}
+,{"stream_name":"stdout","time":673.161165714,"data":"数据根目录: /kaggle/working/fashion-iq/fashion-iq\n"}
+,{"stream_name":"stdout","time":673.161206992,"data":"图片目录  : /kaggle/working/fashion-iq/fashion-iq/images\n"}
+,{"stream_name":"stdout","time":673.161210637,"data":"检查点    : /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stdout","time":673.161213286,"data":"\n"}
+,{"stream_name":"stdout","time":735.613420508,"data":"类别          查询      图库     唯一图    缺图    不可解码  状态\n"}
+,{"stream_name":"stdout","time":735.613458183,"data":"dress     2017    3817    3817     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.613464125,"data":"shirt     2038    6346    6346     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.613468959,"data":"toptee    1961    5373    5373     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.613473237,"data":"\n"}
+,{"stream_name":"stdout","time":735.613477612,"data":"检查点 epoch=30 size=2.53GB sha256=155bb110234bc6aaba60045173eb6bfce402928ad288ba5188dbe13c46676eb4\n"}
+,{"stream_name":"stdout","time":735.613482631,"data":"\n"}
+,{"stream_name":"stdout","time":735.613487123,"data":"查询总数 6016，与官方一致。\n"}
+,{"stream_name":"stdout","time":735.613491983,"data":"\n"}
+,{"stream_name":"stdout","time":735.613496307,"data":"结论: 可以开始评估\n"}
+,{"stream_name":"stdout","time":735.613669458,"data":"检查报告已写入 /kaggle/working/phase2_out/preflight.json\n"}
+,{"stream_name":"stdout","time":735.818855611,"data":"类别          查询      图库     唯一图    缺图    不可解码  状态\n"}
+,{"stream_name":"stdout","time":735.818882356,"data":"dress     2017    3817    3817     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.818887422,"data":"shirt     2038    6346    6346     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.818891869,"data":"toptee    1961    5373    5373     0       0  OK\n"}
+,{"stream_name":"stdout","time":735.81889595,"data":"\n"}
+,{"stream_name":"stdout","time":735.818901639,"data":"检查点 epoch=30 size=2.53GB sha256=155bb110234bc6aaba60045173eb6bfce402928ad288ba5188dbe13c46676eb4\n"}
+,{"stream_name":"stdout","time":735.818910281,"data":"\n"}
+,{"stream_name":"stdout","time":735.818913277,"data":"查询总数 6016，与官方一致。\n"}
+,{"stream_name":"stdout","time":735.818916256,"data":"\n"}
+,{"stream_name":"stdout","time":735.818927979,"data":"结论: 可以开始评估\n"}
+,{"stream_name":"stdout","time":735.818930565,"data":"检查报告已写入 /kaggle/working/phase2_out/preflight.json\n"}
+,{"stream_name":"stdout","time":735.96901204,"data":"\n"}
+,{"stream_name":"stdout","time":735.96905384,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/repro/reproduce.py --repo /kaggle/working/cir/repo --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --categories dress,shirt,toptee --batch-size 64 --workers 4 --out /kaggle/working/phase2_out/baseline\n"}
+,{"stream_name":"stderr","time":737.587754174,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":737.587782729,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":737.790071777,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":737.790099362,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":737.79010385,"data":"\n"}
+,{"stream_name":"stderr","time":737.790107536,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":737.790112279,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stdout","time":739.264750327,"data":"GPU: Tesla T4  15.6GB\n"}
+,{"stream_name":"stdout","time":739.264908801,"data":"从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stdout","time":739.467093661,"data":"GPU: Tesla T4  15.6GB\n"}
+,{"stream_name":"stdout","time":739.467127251,"data":"从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stderr","time":745.545540335,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":745.54557745,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":745.747885649,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":745.747936772,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":745.747941718,"data":"\n"}
+,{"stream_name":"stderr","time":745.747945568,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":745.747950506,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stdout","time":747.099016745,"data":"\n"}
+,{"stream_name":"stdout","time":747.099058033,"data":"[dress] 图库 3817 张 / 查询 2017 条\n"}
+,{"stream_name":"stdout","time":747.301384251,"data":"\n"}
+,{"stream_name":"stdout","time":747.301437692,"data":"[dress] 图库 3817 张 / 查询 2017 条\n"}
+,{"stream_name":"stdout","time":776.780582802,"data":"    图库编码 640/3817  21.6 img/s\n"}
+,{"stream_name":"stdout","time":776.987436062,"data":"    图库编码 640/3817  21.6 img/s\n"}
+,{"stream_name":"stdout","time":804.714622266,"data":"    图库编码 1280/3817  22.2 img/s\n"}
+,{"stream_name":"stdout","time":804.917259295,"data":"    图库编码 1280/3817  22.2 img/s\n"}
+,{"stream_name":"stdout","time":833.547167247,"data":"    图库编码 1920/3817  22.2 img/s\n"}
+,{"stream_name":"stdout","time":833.75458868,"data":"    图库编码 1920/3817  22.2 img/s\n"}
+,{"stream_name":"stdout","time":863.185674537,"data":"    图库编码 2560/3817  22.1 img/s\n"}
+,{"stream_name":"stdout","time":863.388169334,"data":"    图库编码 2560/3817  22.1 img/s\n"}
+,{"stream_name":"stdout","time":892.728616738,"data":"    图库编码 3200/3817  22.0 img/s\n"}
+,{"stream_name":"stdout","time":892.936233505,"data":"    图库编码 3200/3817  22.0 img/s\n"}
+,{"stream_name":"stdout","time":921.29017071,"data":"    图库编码 3817/3817  21.9 img/s\n"}
+,{"stream_name":"stdout","time":921.493163594,"data":"    图库编码 3817/3817  21.9 img/s\n"}
+,{"stream_name":"stdout","time":1039.058281917,"data":"    R@10=23.65  R@50=45.81  R@1=6.15  （图库 174s / 查询 114s）\n"}
+,{"stream_name":"stdout","time":1039.266753364,"data":"    R@10=23.65  R@50=45.81  R@1=6.15  （图库 174s / 查询 114s）\n"}
+,{"stream_name":"stdout","time":1039.784041225,"data":"\n"}
+,{"stream_name":"stdout","time":1039.784077999,"data":"[shirt] 图库 6346 张 / 查询 2038 条\n"}
+,{"stream_name":"stdout","time":1039.986932039,"data":"\n"}
+,{"stream_name":"stdout","time":1039.986970586,"data":"[shirt] 图库 6346 张 / 查询 2038 条\n"}
+,{"stream_name":"stdout","time":1070.498519892,"data":"    图库编码 640/6346  20.8 img/s\n"}
+,{"stream_name":"stdout","time":1070.706687828,"data":"    图库编码 640/6346  20.8 img/s\n"}
+,{"stream_name":"stdout","time":1100.052293821,"data":"    图库编码 1280/6346  21.2 img/s\n"}
+,{"stream_name":"stdout","time":1100.254883763,"data":"    图库编码 1280/6346  21.2 img/s\n"}
+,{"stream_name":"stdout","time":1129.476295988,"data":"    图库编码 1920/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1129.683766977,"data":"    图库编码 1920/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1159.105883674,"data":"    图库编码 2560/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1159.308545999,"data":"    图库编码 2560/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1188.636409541,"data":"    图库编码 3200/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1188.844474731,"data":"    图库编码 3200/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1218.174301286,"data":"    图库编码 3840/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1218.376871674,"data":"    图库编码 3840/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1247.8012931,"data":"    图库编码 4480/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1248.009459054,"data":"    图库编码 4480/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1277.4747631,"data":"    图库编码 5120/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1277.677501072,"data":"    图库编码 5120/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1307.10989877,"data":"    图库编码 5760/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1307.318191741,"data":"    图库编码 5760/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1334.312122784,"data":"    图库编码 6346/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1334.514926708,"data":"    图库编码 6346/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1456.167844933,"data":"    R@10=29.83  R@50=48.87  R@1=10.65  （图库 295s / 查询 115s）\n"}
+,{"stream_name":"stdout","time":1456.373506264,"data":"    R@10=29.83  R@50=48.87  R@1=10.65  （图库 295s / 查询 115s）\n"}
+,{"stream_name":"stdout","time":1456.812434466,"data":"\n"}
+,{"stream_name":"stdout","time":1456.812465109,"data":"[toptee] 图库 5373 张 / 查询 1961 条\n"}
+,{"stream_name":"stdout","time":1457.018168387,"data":"\n"}
+,{"stream_name":"stdout","time":1457.018201121,"data":"[toptee] 图库 5373 张 / 查询 1961 条\n"}
+,{"stream_name":"stdout","time":1487.598722819,"data":"    图库编码 640/5373  20.8 img/s\n"}
+,{"stream_name":"stdout","time":1487.806679905,"data":"    图库编码 640/5373  20.8 img/s\n"}
+,{"stream_name":"stdout","time":1517.432610905,"data":"    图库编码 1280/5373  21.1 img/s\n"}
+,{"stream_name":"stdout","time":1517.635244372,"data":"    图库编码 1280/5373  21.1 img/s\n"}
+,{"stream_name":"stdout","time":1546.840964691,"data":"    图库编码 1920/5373  21.3 img/s\n"}
+,{"stream_name":"stdout","time":1547.049220956,"data":"    图库编码 1920/5373  21.3 img/s\n"}
+,{"stream_name":"stdout","time":1576.468806011,"data":"    图库编码 2560/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1576.671963349,"data":"    图库编码 2560/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1606.145770094,"data":"    图库编码 3200/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1606.354510042,"data":"    图库编码 3200/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":1635.704568956,"data":"    图库编码 3840/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1635.908041091,"data":"    图库编码 3840/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1665.297506487,"data":"    图库编码 4480/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1665.506281538,"data":"    图库编码 4480/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1694.930254623,"data":"    图库编码 5120/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1695.132732837,"data":"    图库编码 5120/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1706.988933065,"data":"    图库编码 5373/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1707.200506125,"data":"    图库编码 5373/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":1823.265528027,"data":"    R@10=30.75  R@50=52.93  R@1=11.37  （图库 250s / 查询 111s）\n"}
+,{"stream_name":"stdout","time":1823.28611647,"data":"\n"}
+,{"stream_name":"stdout","time":1823.286140314,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":1823.286146041,"data":"           R@10(paper)  R@10(repro)      Δ  R@50(paper)  R@50(repro)      Δ\n"}
+,{"stream_name":"stdout","time":1823.286151461,"data":"dress             23.1        23.65  +0.55         45.3        45.81  +0.51\n"}
+,{"stream_name":"stdout","time":1823.286155902,"data":"shirt             29.7        29.83  +0.13         48.6        48.87  +0.27\n"}
+,{"stream_name":"stdout","time":1823.2861606,"data":"toptee            30.6        30.75  +0.15         52.9        52.93  +0.03\n"}
+,{"stream_name":"stdout","time":1823.286164736,"data":"------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1823.286169356,"data":"Average           27.8        28.08  +0.28         48.9        49.20  +0.30\n"}
+,{"stream_name":"stdout","time":1823.286174174,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":1823.286294179,"data":"结果已写入 /kaggle/working/phase2_out/baseline/summary.json，总耗时 1076.5s\n"}
+,{"stream_name":"stdout","time":1823.471810344,"data":"    R@10=30.75  R@50=52.93  R@1=11.37  （图库 250s / 查询 111s）\n"}
+,{"stream_name":"stdout","time":1823.471848924,"data":"\n"}
+,{"stream_name":"stdout","time":1823.471853906,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":1823.471857983,"data":"           R@10(paper)  R@10(repro)      Δ  R@50(paper)  R@50(repro)      Δ\n"}
+,{"stream_name":"stdout","time":1823.471861575,"data":"dress             23.1        23.65  +0.55         45.3        45.81  +0.51\n"}
+,{"stream_name":"stdout","time":1823.471864932,"data":"shirt             29.7        29.83  +0.13         48.6        48.87  +0.27\n"}
+,{"stream_name":"stdout","time":1823.471868285,"data":"toptee            30.6        30.75  +0.15         52.9        52.93  +0.03\n"}
+,{"stream_name":"stdout","time":1823.471873176,"data":"------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":1823.471876533,"data":"Average           27.8        28.08  +0.28         48.9        49.20  +0.30\n"}
+,{"stream_name":"stdout","time":1823.471884703,"data":"==================================================================\n"}
+,{"stream_name":"stdout","time":1823.471887429,"data":"结果已写入 /kaggle/working/phase2_out/baseline/summary.json，总耗时 1076.5s\n"}
+,{"stream_name":"stdout","time":1824.658426482,"data":"基线耗时 1089s\n"}
+,{"stream_name":"stdout","time":1824.659222413,"data":"\n"}
+,{"stream_name":"stdout","time":1824.659238877,"data":"$ /usr/bin/python3 -u /kaggle/working/cir/experiments/phase2_probes.py --repo /kaggle/working/cir/repo --repro /kaggle/working/cir/repro --data-root /kaggle/working/fashion-iq/fashion-iq --checkpoint /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt --out /kaggle/working/phase2_out/probes --categories dress,shirt,toptee --probe both --scales 1,2,4,8,16 --alphas 0,0.25,0.5,1 --splits probe,heldout,all --device cuda --batch-size 64 --workers 4\n"}
+,{"stream_name":"stderr","time":1826.309989898,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":1826.310017458,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":1826.512519898,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":1826.512553658,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stderr","time":1826.512558065,"data":"\n"}
+,{"stream_name":"stderr","time":1826.512561487,"data":"/kaggle/working/cir/repro/reproduce.py:66: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools\u003c81.\n"}
+,{"stream_name":"stderr","time":1826.512565512,"data":"  from pkg_resources import packaging  # noqa: F401\n"}
+,{"stream_name":"stdout","time":1827.975823465,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":1827.975855449,"data":"从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stdout","time":1828.178090852,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":1828.178126601,"data":"从检查点构造模型: /kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\n"}
+,{"stream_name":"stderr","time":1834.185668531,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":1834.18570694,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":1834.388080878,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":1834.388118349,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stderr","time":1834.388122957,"data":"\n"}
+,{"stream_name":"stderr","time":1834.388126139,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.\n"}
+,{"stream_name":"stderr","time":1834.388129892,"data":"  WeightNorm.apply(module, name, dim)\n"}
+,{"stream_name":"stdout","time":1835.441967925,"data":"指标函数: src.eval_utils.get_metrics_fashion\n"}
+,{"stream_name":"stdout","time":1835.644255904,"data":"指标函数: src.eval_utils.get_metrics_fashion\n"}
+,{"stream_name":"stdout","time":1835.728135453,"data":"\n"}
+,{"stream_name":"stdout","time":1835.728155875,"data":"[dress] 图库 3817 / 查询 2017\n"}
+,{"stream_name":"stdout","time":1835.930203215,"data":"\n"}
+,{"stream_name":"stdout","time":1835.930234326,"data":"[dress] 图库 3817 / 查询 2017\n"}
+,{"stream_name":"stdout","time":1867.465998884,"data":"    图库编码 640/3817  20.2 img/s\n"}
+,{"stream_name":"stdout","time":1867.675005217,"data":"    图库编码 640/3817  20.2 img/s\n"}
+,{"stream_name":"stdout","time":1897.551730623,"data":"    图库编码 1280/3817  20.7 img/s\n"}
+,{"stream_name":"stdout","time":1897.761156489,"data":"    图库编码 1280/3817  20.7 img/s\n"}
+,{"stream_name":"stdout","time":1927.07304848,"data":"    图库编码 1920/3817  21.0 img/s\n"}
+,{"stream_name":"stdout","time":1927.275526838,"data":"    图库编码 1920/3817  21.0 img/s\n"}
+,{"stream_name":"stdout","time":1956.733127129,"data":"    图库编码 2560/3817  21.2 img/s\n"}
+,{"stream_name":"stdout","time":1956.941805187,"data":"    图库编码 2560/3817  21.2 img/s\n"}
+,{"stream_name":"stdout","time":1986.520010893,"data":"    图库编码 3200/3817  21.2 img/s\n"}
+,{"stream_name":"stdout","time":1986.72257648,"data":"    图库编码 3200/3817  21.2 img/s\n"}
+,{"stream_name":"stdout","time":2015.306900246,"data":"    图库编码 3817/3817  21.3 img/s\n"}
+,{"stream_name":"stdout","time":2015.429263156,"data":"  图库编码完成 180s\n"}
+,{"stream_name":"stdout","time":2015.429294852,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":2015.513936583,"data":"    图库编码 3817/3817  21.3 img/s\n"}
+,{"stream_name":"stdout","time":2015.513966817,"data":"  图库编码完成 180s\n"}
+,{"stream_name":"stdout","time":2015.513972805,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":2131.371127875,"data":"  [gate] dress/probe s=1: R@1=7.04 R@10=24.48 R@50=44.99 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2131.58408457,"data":"  [gate] dress/probe s=1: R@1=7.04 R@10=24.48 R@50=44.99 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2133.311338405,"data":"  [gate] dress/heldout s=1: R@1=5.26 R@10=22.82 R@50=46.63 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2133.513822117,"data":"  [gate] dress/heldout s=1: R@1=5.26 R@10=22.82 R@50=46.63 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2137.196805289,"data":"  [gate] dress/all s=1: R@1=6.15 R@10=23.65 R@50=45.81 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2137.399340331,"data":"  [gate] dress/all s=1: R@1=6.15 R@10=23.65 R@50=45.81 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2253.127964516,"data":"  [gate] dress/probe s=2: R@1=7.04 R@10=23.29 R@50=44.30 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2253.334998399,"data":"  [gate] dress/probe s=2: R@1=7.04 R@10=23.29 R@50=44.30 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2255.037288825,"data":"  [gate] dress/heldout s=2: R@1=5.06 R@10=22.52 R@50=45.34 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2255.240041073,"data":"  [gate] dress/heldout s=2: R@1=5.06 R@10=22.52 R@50=45.34 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2258.926377366,"data":"  [gate] dress/all s=2: R@1=6.05 R@10=22.91 R@50=44.82 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2259.132164398,"data":"  [gate] dress/all s=2: R@1=6.05 R@10=22.91 R@50=44.82 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2374.654444824,"data":"  [gate] dress/probe s=4: R@1=6.74 R@10=20.42 R@50=42.22 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2374.868094423,"data":"  [gate] dress/probe s=4: R@1=6.74 R@10=20.42 R@50=42.22 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2376.588754798,"data":"  [gate] dress/heldout s=4: R@1=4.17 R@10=18.95 R@50=41.96 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2376.791344514,"data":"  [gate] dress/heldout s=4: R@1=4.17 R@10=18.95 R@50=41.96 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2380.511446761,"data":"  [gate] dress/all s=4: R@1=5.45 R@10=19.68 R@50=42.09 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2380.714351617,"data":"  [gate] dress/all s=4: R@1=5.45 R@10=19.68 R@50=42.09 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2496.314057809,"data":"  [gate] dress/probe s=8: R@1=5.25 R@10=16.06 R@50=35.68 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2496.527441908,"data":"  [gate] dress/probe s=8: R@1=5.25 R@10=16.06 R@50=35.68 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2498.252014577,"data":"  [gate] dress/heldout s=8: R@1=2.88 R@10=14.68 R@50=35.42 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2498.454711698,"data":"  [gate] dress/heldout s=8: R@1=2.88 R@10=14.68 R@50=35.42 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2502.227151246,"data":"  [gate] dress/all s=8: R@1=4.07 R@10=15.37 R@50=35.55 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2502.432481362,"data":"  [gate] dress/all s=8: R@1=4.07 R@10=15.37 R@50=35.55 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2618.106808136,"data":"  [gate] dress/probe s=16: R@1=3.67 R@10=13.68 R@50=30.92 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2618.314132483,"data":"  [gate] dress/probe s=16: R@1=3.67 R@10=13.68 R@50=30.92 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2620.031485537,"data":"  [gate] dress/heldout s=16: R@1=2.38 R@10=11.51 R@50=30.56 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2620.234174118,"data":"  [gate] dress/heldout s=16: R@1=2.38 R@10=11.51 R@50=30.56 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2624.046545752,"data":"  [gate] dress/all s=16: R@1=3.02 R@10=12.59 R@50=30.74 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2624.046738393,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":2624.249117984,"data":"  [gate] dress/all s=16: R@1=3.02 R@10=12.59 R@50=30.74 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2624.249150416,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":2739.825502997,"data":"  [ivs] dress/probe alpha=0: R@1=4.06 R@10=15.66 R@50=35.58 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2740.039431966,"data":"  [ivs] dress/probe alpha=0: R@1=4.06 R@10=15.66 R@50=35.58 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2741.7419746,"data":"  [ivs] dress/heldout alpha=0: R@1=3.57 R@10=15.28 R@50=34.62 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2741.945490764,"data":"  [ivs] dress/heldout alpha=0: R@1=3.57 R@10=15.28 R@50=34.62 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2745.686022832,"data":"  [ivs] dress/all alpha=0: R@1=3.82 R@10=15.47 R@50=35.10 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2745.889951581,"data":"  [ivs] dress/all alpha=0: R@1=3.82 R@10=15.47 R@50=35.10 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2861.380098471,"data":"  [ivs] dress/probe alpha=0.25: R@1=4.76 R@10=17.54 R@50=37.56 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2861.587460607,"data":"  [ivs] dress/probe alpha=0.25: R@1=4.76 R@10=17.54 R@50=37.56 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2863.313658393,"data":"  [ivs] dress/heldout alpha=0.25: R@1=4.27 R@10=17.46 R@50=39.78 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2863.516336478,"data":"  [ivs] dress/heldout alpha=0.25: R@1=4.27 R@10=17.46 R@50=39.78 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2867.20597666,"data":"  [ivs] dress/all alpha=0.25: R@1=4.51 R@10=17.50 R@50=38.67 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2867.409448508,"data":"  [ivs] dress/all alpha=0.25: R@1=4.51 R@10=17.50 R@50=38.67 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2982.734088356,"data":"  [ivs] dress/probe alpha=0.5: R@1=5.55 R@10=20.52 R@50=42.52 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2982.946729646,"data":"  [ivs] dress/probe alpha=0.5: R@1=5.55 R@10=20.52 R@50=42.52 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2984.650268412,"data":"  [ivs] dress/heldout alpha=0.5: R@1=5.36 R@10=21.33 R@50=43.65 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2984.852908937,"data":"  [ivs] dress/heldout alpha=0.5: R@1=5.36 R@10=21.33 R@50=43.65 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2988.511019993,"data":"  [ivs] dress/all alpha=0.5: R@1=5.45 R@10=20.92 R@50=43.08 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":2988.713985974,"data":"  [ivs] dress/all alpha=0.5: R@1=5.45 R@10=20.92 R@50=43.08 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3104.319087105,"data":"  [ivs] dress/probe alpha=1: R@1=7.04 R@10=24.48 R@50=44.99 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3104.526061695,"data":"  [ivs] dress/probe alpha=1: R@1=7.04 R@10=24.48 R@50=44.99 | 1009 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3106.222594168,"data":"  [ivs] dress/heldout alpha=1: R@1=5.26 R@10=22.82 R@50=46.63 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3106.425161378,"data":"  [ivs] dress/heldout alpha=1: R@1=5.26 R@10=22.82 R@50=46.63 | 1008 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3110.086442291,"data":"  [ivs] dress/all alpha=1: R@1=6.15 R@10=23.65 R@50=45.81 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3110.288807423,"data":"  [ivs] dress/all alpha=1: R@1=6.15 R@10=23.65 R@50=45.81 | 2017 q / 3817 g | 114s\n"}
+,{"stream_name":"stdout","time":3110.795520628,"data":"\n"}
+,{"stream_name":"stdout","time":3110.795555522,"data":"[shirt] 图库 6346 / 查询 2038\n"}
+,{"stream_name":"stdout","time":3110.999037612,"data":"\n"}
+,{"stream_name":"stdout","time":3110.999080253,"data":"[shirt] 图库 6346 / 查询 2038\n"}
+,{"stream_name":"stdout","time":3141.696778167,"data":"    图库编码 640/6346  20.7 img/s\n"}
+,{"stream_name":"stdout","time":3141.907188188,"data":"    图库编码 640/6346  20.7 img/s\n"}
+,{"stream_name":"stdout","time":3171.454341204,"data":"    图库编码 1280/6346  21.1 img/s\n"}
+,{"stream_name":"stdout","time":3171.656812833,"data":"    图库编码 1280/6346  21.1 img/s\n"}
+,{"stream_name":"stdout","time":3200.885604687,"data":"    图库编码 1920/6346  21.3 img/s\n"}
+,{"stream_name":"stdout","time":3201.096604645,"data":"    图库编码 1920/6346  21.3 img/s\n"}
+,{"stream_name":"stdout","time":3230.585217343,"data":"    图库编码 2560/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3230.787720262,"data":"    图库编码 2560/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3260.275544733,"data":"    图库编码 3200/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3260.486731421,"data":"    图库编码 3200/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3289.871356669,"data":"    图库编码 3840/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3290.07410929,"data":"    图库编码 3840/6346  21.4 img/s\n"}
+,{"stream_name":"stdout","time":3319.472105599,"data":"    图库编码 4480/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3319.682077409,"data":"    图库编码 4480/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3349.069685824,"data":"    图库编码 5120/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3349.272484361,"data":"    图库编码 5120/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3378.647130011,"data":"    图库编码 5760/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3378.857272969,"data":"    图库编码 5760/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3405.866292933,"data":"    图库编码 6346/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3405.992178093,"data":"  图库编码完成 295s\n"}
+,{"stream_name":"stdout","time":3405.992209814,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":3406.068245274,"data":"    图库编码 6346/6346  21.5 img/s\n"}
+,{"stream_name":"stdout","time":3406.068276904,"data":"  图库编码完成 295s\n"}
+,{"stream_name":"stdout","time":3406.068283158,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":3524.428946062,"data":"  [gate] shirt/probe s=1: R@1=10.89 R@10=29.73 R@50=48.97 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3524.640153283,"data":"  [gate] shirt/probe s=1: R@1=10.89 R@10=29.73 R@50=48.97 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3527.757615282,"data":"  [gate] shirt/heldout s=1: R@1=10.40 R@10=29.93 R@50=48.77 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3527.960261983,"data":"  [gate] shirt/heldout s=1: R@1=10.40 R@10=29.93 R@50=48.77 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3534.596637167,"data":"  [gate] shirt/all s=1: R@1=10.65 R@10=29.83 R@50=48.87 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3534.798860626,"data":"  [gate] shirt/all s=1: R@1=10.65 R@10=29.83 R@50=48.87 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3653.00758318,"data":"  [gate] shirt/probe s=2: R@1=10.50 R@10=26.79 R@50=47.20 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3653.219658122,"data":"  [gate] shirt/probe s=2: R@1=10.50 R@10=26.79 R@50=47.20 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3656.343408384,"data":"  [gate] shirt/heldout s=2: R@1=9.81 R@10=27.48 R@50=45.83 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3656.545818344,"data":"  [gate] shirt/heldout s=2: R@1=9.81 R@10=27.48 R@50=45.83 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3663.06300835,"data":"  [gate] shirt/all s=2: R@1=10.16 R@10=27.13 R@50=46.52 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3663.265971345,"data":"  [gate] shirt/all s=2: R@1=10.16 R@10=27.13 R@50=46.52 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3781.60430696,"data":"  [gate] shirt/probe s=4: R@1=9.32 R@10=24.14 R@50=41.12 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3781.815208347,"data":"  [gate] shirt/probe s=4: R@1=9.32 R@10=24.14 R@50=41.12 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3784.9442036,"data":"  [gate] shirt/heldout s=4: R@1=8.73 R@10=23.85 R@50=38.86 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3785.146846027,"data":"  [gate] shirt/heldout s=4: R@1=8.73 R@10=23.85 R@50=38.86 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3791.618534652,"data":"  [gate] shirt/all s=4: R@1=9.03 R@10=23.99 R@50=39.99 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3791.821578758,"data":"  [gate] shirt/all s=4: R@1=9.03 R@10=23.99 R@50=39.99 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3910.007218408,"data":"  [gate] shirt/probe s=8: R@1=7.75 R@10=21.20 R@50=36.90 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3910.218509198,"data":"  [gate] shirt/probe s=8: R@1=7.75 R@10=21.20 R@50=36.90 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3913.316127564,"data":"  [gate] shirt/heldout s=8: R@1=8.83 R@10=19.53 R@50=34.64 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3913.518780446,"data":"  [gate] shirt/heldout s=8: R@1=8.83 R@10=19.53 R@50=34.64 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3919.985801732,"data":"  [gate] shirt/all s=8: R@1=8.29 R@10=20.36 R@50=35.77 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":3920.188884839,"data":"  [gate] shirt/all s=8: R@1=8.29 R@10=20.36 R@50=35.77 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4038.454292156,"data":"  [gate] shirt/probe s=16: R@1=6.28 R@10=19.14 R@50=33.07 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4038.666025328,"data":"  [gate] shirt/probe s=16: R@1=6.28 R@10=19.14 R@50=33.07 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4041.743017007,"data":"  [gate] shirt/heldout s=16: R@1=8.24 R@10=17.76 R@50=30.72 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4041.949495761,"data":"  [gate] shirt/heldout s=16: R@1=8.24 R@10=17.76 R@50=30.72 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4048.398468638,"data":"  [gate] shirt/all s=16: R@1=7.26 R@10=18.45 R@50=31.89 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4048.398785799,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":4048.602281103,"data":"  [gate] shirt/all s=16: R@1=7.26 R@10=18.45 R@50=31.89 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4048.602312986,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":4166.915482511,"data":"  [ivs] shirt/probe alpha=0: R@1=8.54 R@10=21.10 R@50=36.51 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4167.127683356,"data":"  [ivs] shirt/probe alpha=0: R@1=8.54 R@10=21.10 R@50=36.51 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4170.197229407,"data":"  [ivs] shirt/heldout alpha=0: R@1=8.24 R@10=21.20 R@50=34.45 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4170.39965297,"data":"  [ivs] shirt/heldout alpha=0: R@1=8.24 R@10=21.20 R@50=34.45 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4176.77376713,"data":"  [ivs] shirt/all alpha=0: R@1=8.39 R@10=21.15 R@50=35.48 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4176.979480953,"data":"  [ivs] shirt/all alpha=0: R@1=8.39 R@10=21.15 R@50=35.48 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4295.283008327,"data":"  [ivs] shirt/probe alpha=0.25: R@1=9.22 R@10=23.26 R@50=39.74 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4295.494730289,"data":"  [ivs] shirt/probe alpha=0.25: R@1=9.22 R@10=23.26 R@50=39.74 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4298.580307735,"data":"  [ivs] shirt/heldout alpha=0.25: R@1=8.54 R@10=22.37 R@50=38.27 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4298.78283043,"data":"  [ivs] shirt/heldout alpha=0.25: R@1=8.54 R@10=22.37 R@50=38.27 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4305.332396814,"data":"  [ivs] shirt/all alpha=0.25: R@1=8.88 R@10=22.82 R@50=39.01 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4305.539433682,"data":"  [ivs] shirt/all alpha=0.25: R@1=8.88 R@10=22.82 R@50=39.01 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4423.82169822,"data":"  [ivs] shirt/probe alpha=0.5: R@1=10.11 R@10=25.91 R@50=44.55 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4424.033315563,"data":"  [ivs] shirt/probe alpha=0.5: R@1=10.11 R@10=25.91 R@50=44.55 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4427.119713888,"data":"  [ivs] shirt/heldout alpha=0.5: R@1=9.72 R@10=25.52 R@50=43.57 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4427.322331666,"data":"  [ivs] shirt/heldout alpha=0.5: R@1=9.72 R@10=25.52 R@50=43.57 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4433.715061766,"data":"  [ivs] shirt/all alpha=0.5: R@1=9.91 R@10=25.71 R@50=44.06 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4433.923455968,"data":"  [ivs] shirt/all alpha=0.5: R@1=9.91 R@10=25.71 R@50=44.06 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4552.177212043,"data":"  [ivs] shirt/probe alpha=1: R@1=10.89 R@10=29.73 R@50=48.97 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4552.388951024,"data":"  [ivs] shirt/probe alpha=1: R@1=10.89 R@10=29.73 R@50=48.97 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4555.485599773,"data":"  [ivs] shirt/heldout alpha=1: R@1=10.40 R@10=29.93 R@50=48.77 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4555.688257804,"data":"  [ivs] shirt/heldout alpha=1: R@1=10.40 R@10=29.93 R@50=48.77 | 1019 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4562.269282549,"data":"  [ivs] shirt/all alpha=1: R@1=10.65 R@10=29.83 R@50=48.87 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4562.471697196,"data":"  [ivs] shirt/all alpha=1: R@1=10.65 R@10=29.83 R@50=48.87 | 2038 q / 6346 g | 115s\n"}
+,{"stream_name":"stdout","time":4562.875902106,"data":"\n"}
+,{"stream_name":"stdout","time":4562.875939923,"data":"[toptee] 图库 5373 / 查询 1961\n"}
+,{"stream_name":"stdout","time":4563.082444292,"data":"\n"}
+,{"stream_name":"stdout","time":4563.082508202,"data":"[toptee] 图库 5373 / 查询 1961\n"}
+,{"stream_name":"stdout","time":4593.746448816,"data":"    图库编码 640/5373  20.7 img/s\n"}
+,{"stream_name":"stdout","time":4593.958234299,"data":"    图库编码 640/5373  20.7 img/s\n"}
+,{"stream_name":"stdout","time":4623.550899732,"data":"    图库编码 1280/5373  21.1 img/s\n"}
+,{"stream_name":"stdout","time":4623.753488643,"data":"    图库编码 1280/5373  21.1 img/s\n"}
+,{"stream_name":"stdout","time":4652.93229451,"data":"    图库编码 1920/5373  21.3 img/s\n"}
+,{"stream_name":"stdout","time":4653.144518906,"data":"    图库编码 1920/5373  21.3 img/s\n"}
+,{"stream_name":"stdout","time":4682.574552427,"data":"    图库编码 2560/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":4682.777155255,"data":"    图库编码 2560/5373  21.4 img/s\n"}
+,{"stream_name":"stdout","time":4712.053094566,"data":"    图库编码 3200/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4712.265009284,"data":"    图库编码 3200/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4741.523073997,"data":"    图库编码 3840/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4741.725691597,"data":"    图库编码 3840/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4771.145998698,"data":"    图库编码 4480/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4771.357845355,"data":"    图库编码 4480/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4800.776326969,"data":"    图库编码 5120/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4800.978876862,"data":"    图库编码 5120/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4812.919885562,"data":"    图库编码 5373/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4813.038416329,"data":"  图库编码完成 250s\n"}
+,{"stream_name":"stdout","time":4813.038449099,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":4813.127889121,"data":"    图库编码 5373/5373  21.5 img/s\n"}
+,{"stream_name":"stdout","time":4813.127917266,"data":"  图库编码完成 250s\n"}
+,{"stream_name":"stdout","time":4813.127923646,"data":"  --- gate 扫描 (g0=0.060785, tanh=0.060710) ---\n"}
+,{"stream_name":"stdout","time":4926.184451063,"data":"  [gate] toptee/probe s=1: R@1=11.72 R@10=30.78 R@50=52.40 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":4926.396873278,"data":"  [gate] toptee/probe s=1: R@1=11.72 R@10=30.78 R@50=52.40 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":4928.848601713,"data":"  [gate] toptee/heldout s=1: R@1=11.02 R@10=30.71 R@50=53.47 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":4929.051087953,"data":"  [gate] toptee/heldout s=1: R@1=11.02 R@10=30.71 R@50=53.47 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":4934.212927412,"data":"  [gate] toptee/all s=1: R@1=11.37 R@10=30.75 R@50=52.93 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":4934.41735787,"data":"  [gate] toptee/all s=1: R@1=11.37 R@10=30.75 R@50=52.93 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5047.433534534,"data":"  [gate] toptee/probe s=2: R@1=12.03 R@10=30.28 R@50=52.19 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5047.646220771,"data":"  [gate] toptee/probe s=2: R@1=12.03 R@10=30.28 R@50=52.19 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5050.093602269,"data":"  [gate] toptee/heldout s=2: R@1=9.59 R@10=31.12 R@50=52.45 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5050.296060822,"data":"  [gate] toptee/heldout s=2: R@1=9.59 R@10=31.12 R@50=52.45 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5055.529347393,"data":"  [gate] toptee/all s=2: R@1=10.81 R@10=30.70 R@50=52.32 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5055.733064003,"data":"  [gate] toptee/all s=2: R@1=10.81 R@10=30.70 R@50=52.32 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5168.64544975,"data":"  [gate] toptee/probe s=4: R@1=11.62 R@10=28.13 R@50=47.60 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5168.858295538,"data":"  [gate] toptee/probe s=4: R@1=11.62 R@10=28.13 R@50=47.60 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5171.340225899,"data":"  [gate] toptee/heldout s=4: R@1=8.57 R@10=27.35 R@50=48.88 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5171.542872484,"data":"  [gate] toptee/heldout s=4: R@1=8.57 R@10=27.35 R@50=48.88 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5176.697976884,"data":"  [gate] toptee/all s=4: R@1=10.10 R@10=27.74 R@50=48.24 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5176.90158044,"data":"  [gate] toptee/all s=4: R@1=10.10 R@10=27.74 R@50=48.24 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5289.786851712,"data":"  [gate] toptee/probe s=8: R@1=9.28 R@10=23.75 R@50=42.20 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5289.999815274,"data":"  [gate] toptee/probe s=8: R@1=9.28 R@10=23.75 R@50=42.20 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5292.480224113,"data":"  [gate] toptee/heldout s=8: R@1=6.33 R@10=23.78 R@50=42.14 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5292.682781822,"data":"  [gate] toptee/heldout s=8: R@1=6.33 R@10=23.78 R@50=42.14 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5297.797450717,"data":"  [gate] toptee/all s=8: R@1=7.80 R@10=23.76 R@50=42.17 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5298.002155016,"data":"  [gate] toptee/all s=8: R@1=7.80 R@10=23.76 R@50=42.17 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5410.947488709,"data":"  [gate] toptee/probe s=16: R@1=8.46 R@10=20.29 R@50=38.84 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5411.160670293,"data":"  [gate] toptee/probe s=16: R@1=8.46 R@10=20.29 R@50=38.84 | 981 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5413.645554709,"data":"  [gate] toptee/heldout s=16: R@1=5.41 R@10=19.18 R@50=36.22 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5413.847960998,"data":"  [gate] toptee/heldout s=16: R@1=5.41 R@10=19.18 R@50=36.22 | 980 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5419.008130041,"data":"  [gate] toptee/all s=16: R@1=6.94 R@10=19.73 R@50=37.53 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5419.008471067,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":5419.211489045,"data":"  [gate] toptee/all s=16: R@1=6.94 R@10=19.73 R@50=37.53 | 1961 q / 5373 g | 110s\n"}
+,{"stream_name":"stdout","time":5419.21152156,"data":"  --- IVS alpha 扫描 ---\n"}
+,{"stream_name":"stdout","time":5532.349472087,"data":"  [ivs] toptee/probe alpha=0: R@1=8.97 R@10=23.24 R@50=38.43 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5532.562765654,"data":"  [ivs] toptee/probe alpha=0: R@1=8.97 R@10=23.24 R@50=38.43 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5535.028705417,"data":"  [ivs] toptee/heldout alpha=0: R@1=6.33 R@10=21.63 R@50=39.39 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5535.231210763,"data":"  [ivs] toptee/heldout alpha=0: R@1=6.33 R@10=21.63 R@50=39.39 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5540.378354811,"data":"  [ivs] toptee/all alpha=0: R@1=7.65 R@10=22.44 R@50=38.91 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5540.58295385,"data":"  [ivs] toptee/all alpha=0: R@1=7.65 R@10=22.44 R@50=38.91 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5653.728856965,"data":"  [ivs] toptee/probe alpha=0.25: R@1=9.79 R@10=25.08 R@50=42.61 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5653.94182848,"data":"  [ivs] toptee/probe alpha=0.25: R@1=9.79 R@10=25.08 R@50=42.61 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5656.390823933,"data":"  [ivs] toptee/heldout alpha=0.25: R@1=6.84 R@10=24.08 R@50=43.27 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5656.593346084,"data":"  [ivs] toptee/heldout alpha=0.25: R@1=6.84 R@10=24.08 R@50=43.27 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5661.750814201,"data":"  [ivs] toptee/all alpha=0.25: R@1=8.31 R@10=24.58 R@50=42.94 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5661.953914897,"data":"  [ivs] toptee/all alpha=0.25: R@1=8.31 R@10=24.58 R@50=42.94 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5774.980073398,"data":"  [ivs] toptee/probe alpha=0.5: R@1=11.42 R@10=29.05 R@50=48.93 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5775.193468531,"data":"  [ivs] toptee/probe alpha=0.5: R@1=11.42 R@10=29.05 R@50=48.93 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5777.63117441,"data":"  [ivs] toptee/heldout alpha=0.5: R@1=9.80 R@10=28.16 R@50=49.39 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5777.833828387,"data":"  [ivs] toptee/heldout alpha=0.5: R@1=9.80 R@10=28.16 R@50=49.39 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5783.158503991,"data":"  [ivs] toptee/all alpha=0.5: R@1=10.61 R@10=28.61 R@50=49.16 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5783.362794356,"data":"  [ivs] toptee/all alpha=0.5: R@1=10.61 R@10=28.61 R@50=49.16 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5896.4850515,"data":"  [ivs] toptee/probe alpha=1: R@1=11.72 R@10=30.78 R@50=52.40 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5896.698921208,"data":"  [ivs] toptee/probe alpha=1: R@1=11.72 R@10=30.78 R@50=52.40 | 981 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5899.173999963,"data":"  [ivs] toptee/heldout alpha=1: R@1=11.02 R@10=30.71 R@50=53.47 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5899.376442996,"data":"  [ivs] toptee/heldout alpha=1: R@1=11.02 R@10=30.71 R@50=53.47 | 980 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5904.533599059,"data":"  [ivs] toptee/all alpha=1: R@1=11.37 R@10=30.75 R@50=52.93 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5904.535997713,"data":"\n"}
+,{"stream_name":"stdout","time":5904.536020935,"data":"结果: /kaggle/working/phase2_out/probes/probe_metrics.csv (81 行)\n"}
+,{"stream_name":"stdout","time":5904.735980272,"data":"  [ivs] toptee/all alpha=1: R@1=11.37 R@10=30.75 R@50=52.93 | 1961 q / 5373 g | 111s\n"}
+,{"stream_name":"stdout","time":5904.736022443,"data":"\n"}
+,{"stream_name":"stdout","time":5904.736029168,"data":"结果: /kaggle/working/phase2_out/probes/probe_metrics.csv (81 行)\n"}
+,{"stream_name":"stdout","time":5905.848867947,"data":"探针耗时 4081s\n"}
+,{"stream_name":"stdout","time":5905.849789261,"data":"\n"}
+,{"stream_name":"stdout","time":5905.849812766,"data":"基线: {\n"}
+,{"stream_name":"stdout","time":5905.849819062,"data":"  \"dress\": {\n"}
+,{"stream_name":"stdout","time":5905.849823861,"data":"    \"paper_R@10\": 23.1,\n"}
+,{"stream_name":"stdout","time":5905.849828309,"data":"    \"repro_R@10\": 23.649,\n"}
+,{"stream_name":"stdout","time":5905.849832763,"data":"    \"diff_R@10\": 0.55,\n"}
+,{"stream_name":"stdout","time":5905.849837374,"data":"    \"paper_R@50\": 45.3,\n"}
+,{"stream_name":"stdout","time":5905.849841869,"data":"    \"repro_R@50\": 45.8106,\n"}
+,{"stream_name":"stdout","time":5905.849846189,"data":"    \"diff_R@50\": 0.51\n"}
+,{"stream_name":"stdout","time":5905.849850417,"data":"  },\n"}
+,{"stream_name":"stdout","time":5905.849854667,"data":"  \"shirt\": {\n"}
+,{"stream_name":"stdout","time":5905.849859256,"data":"    \"paper_R@10\": 29.7,\n"}
+,{"stream_name":"stdout","time":5905.849863732,"data":"    \"repro_R@10\": 29.8332,\n"}
+,{"stream_name":"stdout","time":5905.849868077,"data":"    \"diff_R@10\": 0.13,\n"}
+,{"stream_name":"stdout","time":5905.849885472,"data":"    \"paper_R@50\": 48.6,\n"}
+,{"stream_name":"stdout","time":5905.849889392,"data":"    \"repro_R@50\": 48.8714,\n"}
+,{"stream_name":"stdout","time":5905.849892869,"data":"    \"diff_R@50\": 0.27\n"}
+,{"stream_name":"stdout","time":5905.84989622,"data":"  },\n"}
+,{"stream_name":"stdout","time":5905.849899544,"data":"  \"toptee\": {\n"}
+,{"stream_name":"stdout","time":5905.849902695,"data":"    \"paper_R@10\": 30.6,\n"}
+,{"stream_name":"stdout","time":5905.849905997,"data":"    \"repro_R@10\": 30.7496,\n"}
+,{"stream_name":"stdout","time":5905.849909332,"data":"    \"diff_R@10\": 0.15,\n"}
+,{"stream_name":"stdout","time":5905.849912825,"data":"    \"paper_R@50\": 52.9,\n"}
+,{"stream_name":"stdout","time":5905.849916134,"data":"    \"repro_R@50\": 52.9322,\n"}
+,{"stream_name":"stdout","time":5905.84991967,"data":"    \"diff_R@50\": 0.03\n"}
+,{"stream_name":"stdout","time":5905.849923072,"data":"  },\n"}
+,{"stream_name":"stdout","time":5905.849926357,"data":"  \"average\": {\n"}
+,{"stream_name":"stdout","time":5905.849929785,"data":"    \"paper_R@10\": 27.8,\n"}
+,{"stream_name":"stdout","time":5905.849933302,"data":"    \"repro_R@10\": 28.08,\n"}
+,{"stream_name":"stdout","time":5905.849942676,"data":"    \"diff_R@10\": 0.28,\n"}
+,{"stream_name":"stdout","time":5905.849946082,"data":"    \"paper_R@50\": 48.9,\n"}
+,{"stream_name":"stdout","time":5905.849949394,"data":"    \"repro_R@50\": 49.2,\n"}
+,{"stream_name":"stdout","time":5905.849952649,"data":"    \"diff_R@50\": 0.3\n"}
+,{"stream_name":"stdout","time":5905.849955827,"data":"  }\n"}
+,{"stream_name":"stdout","time":5905.849959122,"data":"}\n"}
+,{"stream_name":"stdout","time":5905.850654358,"data":"探针: {\n"}
+,{"stream_name":"stdout","time":5905.850670802,"data":"  \"checkpoint\": \"/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt\",\n"}
+,{"stream_name":"stdout","time":5905.850675362,"data":"  \"checkpoint_epoch\": 30,\n"}
+,{"stream_name":"stdout","time":5905.850678878,"data":"  \"data_root\": \"/kaggle/working/fashion-iq/fashion-iq\",\n"}
+,{"stream_name":"stdout","time":5905.850682579,"data":"  \"categories\": [\n"}
+,{"stream_name":"stdout","time":5905.850685929,"data":"    \"dress\",\n"}
+,{"stream_name":"stdout","time":5905.850689222,"data":"    \"shirt\",\n"}
+,{"stream_name":"stdout","time":5905.850692537,"data":"    \"toptee\"\n"}
+,{"stream_name":"stdout","time":5905.850695764,"data":"  ],\n"}
+,{"stream_name":"stdout","time":5905.850698744,"data":"  \"scales\": [\n"}
+,{"stream_name":"stdout","time":5905.850702671,"data":"    1.0,\n"}
+,{"stream_name":"stdout","time":5905.850706328,"data":"    2.0,\n"}
+,{"stream_name":"stdout","time":5905.850709502,"data":"    4.0,\n"}
+,{"stream_name":"stdout","time":5905.8507131,"data":"    8.0,\n"}
+,{"stream_name":"stdout","time":5905.850716602,"data":"    16.0\n"}
+,{"stream_name":"stdout","time":5905.850719857,"data":"  ],\n"}
+,{"stream_name":"stdout","time":5905.85072308,"data":"  \"alphas\": [\n"}
+,{"stream_name":"stdout","time":5905.850726503,"data":"    0.0,\n"}
+,{"stream_name":"stdout","time":5905.850729765,"data":"    0.25,\n"}
+,{"stream_name":"stdout","time":5905.850733372,"data":"    0.5,\n"}
+,{"stream_name":"stdout","time":5905.850736501,"data":"    1.0\n"}
+,{"stream_name":"stdout","time":5905.850739655,"data":"  ],\n"}
+,{"stream_name":"stdout","time":5905.850742777,"data":"  \"splits\": [\n"}
+,{"stream_name":"stdout","time":5905.850745988,"data":"    \"probe\",\n"}
+,{"stream_name":"stdout","time":5905.850749242,"data":"    \"heldout\",\n"}
+,{"stream_name":"stdout","time":5905.850752499,"data":"    \"all\"\n"}
+,{"stream_name":"stdout","time":5905.850764812,"data":"  ],\n"}
+,{"stream_name":"stdout","time":5905.850768991,"data":"  \"orig_gate\": 0.060784850269556046,\n"}
+,{"stream_name":"stdout","time":5905.850772585,"data":"  \"orig_tanh\": 0.06071009816366536,\n"}
+,{"stream_name":"stdout","time":5905.850776392,"data":"  \"metric_function\": \"src.eval_utils.get_metrics_fashion\",\n"}
+,{"stream_name":"stdout","time":5905.850780565,"data":"  \"device\": \"cuda\",\n"}
+,{"stream_name":"stdout","time":5905.850784079,"data":"  \"batch_size\": 64,\n"}
+,{"stream_name":"stdout","time":5905.850787603,"data":"  \"rows\": 81,\n"}
+,{"stream_name":"stdout","time":5905.850790975,"data":"  \"smoke_test\": false\n"}
+,{"stream_name":"stdout","time":5905.850794539,"data":"}\n"}
+,{"stream_name":"stdout","time":5905.85145929,"data":"\n"}
+,{"stream_name":"stdout","time":5905.851475305,"data":"全部完成。\n"}
+,{"stream_name":"stderr","time":5908.853769516,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5908.853813631,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5909.006049133,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5909.006071925,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5909.81445059,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5909.909926608,"data":"[NbConvertApp] Writing 38073 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5912.376729962,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5912.911888601,"data":"[NbConvertApp] Writing 338435 bytes to __results__.html\n"}
+]

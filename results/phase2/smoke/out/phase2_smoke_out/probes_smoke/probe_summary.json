@@ -1,0 +1,26 @@
+{
+  "checkpoint": "/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt",
+  "checkpoint_epoch": 30,
+  "data_root": "/kaggle/working/fashion-iq/fashion-iq",
+  "categories": [
+    "shirt"
+  ],
+  "scales": [
+    1.0,
+    4.0
+  ],
+  "alphas": [
+    0.0,
+    1.0
+  ],
+  "splits": [
+    "all"
+  ],
+  "orig_gate": 0.060784850269556046,
+  "orig_tanh": 0.06071009816366536,
+  "metric_function": "src.eval_utils.get_metrics_fashion",
+  "device": "cpu",
+  "batch_size": 16,
+  "rows": 4,
+  "smoke_test": true
+}

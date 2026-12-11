@@ -1,0 +1,145 @@
+{
+  "paper": "Context-I2W: Mapping Images to Context-dependent Words for Accurate Zero-Shot Composed Image Retrieval (AAAI 2024), Table 4",
+  "paper_table4": {
+    "dress": {
+      "R@10": 23.1,
+      "R@50": 45.3
+    },
+    "shirt": {
+      "R@10": 29.7,
+      "R@50": 48.6
+    },
+    "toptee": {
+      "R@10": 30.6,
+      "R@50": 52.9
+    },
+    "average": {
+      "R@10": 27.8,
+      "R@50": 48.9
+    }
+  },
+  "checkpoint": {
+    "path": "/kaggle/input/datasets/arieltian95/context-i2w-ckpt/epoch_30.pt",
+    "epoch": 30,
+    "size_bytes": 2532409369
+  },
+  "metric_function": "src.eval_utils.get_metrics_fashion",
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpu": "Tesla T4"
+  },
+  "config": {
+    "batch_size": 64,
+    "workers": 4,
+    "device": "cuda",
+    "middle_dim": 512,
+    "n_layer": 2
+  },
+  "categories": {
+    "dress": {
+      "category": "dress",
+      "queries": 2017,
+      "gallery": 3817,
+      "split_token": 49405,
+      "metrics": {
+        "R@1": 6.1477,
+        "R@5": 17.0055,
+        "R@10": 23.649,
+        "R@50": 45.8106,
+        "R@100": 57.1641
+      },
+      "target_rank_mean": 322.67,
+      "target_rank_median": 66,
+      "seconds": {
+        "gallery": 174.3,
+        "queries": 113.6,
+        "metrics": 3.5
+      },
+      "smoke_test": false
+    },
+    "shirt": {
+      "category": "shirt",
+      "queries": 2038,
+      "gallery": 6346,
+      "split_token": 49405,
+      "metrics": {
+        "R@1": 10.6477,
+        "R@5": 22.6202,
+        "R@10": 29.8332,
+        "R@50": 48.8714,
+        "R@100": 58.8813
+      },
+      "target_rank_mean": 463.59,
+      "target_rank_median": 54,
+      "seconds": {
+        "gallery": 294.7,
+        "queries": 115.0,
+        "metrics": 6.0
+      },
+      "smoke_test": false
+    },
+    "toptee": {
+      "category": "toptee",
+      "queries": 1961,
+      "gallery": 5373,
+      "split_token": 49405,
+      "metrics": {
+        "R@1": 11.3717,
+        "R@5": 25.0382,
+        "R@10": 30.7496,
+        "R@50": 52.9322,
+        "R@100": 63.437
+      },
+      "target_rank_mean": 311.75,
+      "target_rank_median": 43,
+      "seconds": {
+        "gallery": 250.3,
+        "queries": 110.7,
+        "metrics": 4.8
+      },
+      "smoke_test": false
+    }
+  },
+  "average": {
+    "R@10": 28.08,
+    "R@50": 49.2
+  },
+  "comparison": {
+    "dress": {
+      "paper_R@10": 23.1,
+      "repro_R@10": 23.649,
+      "diff_R@10": 0.55,
+      "paper_R@50": 45.3,
+      "repro_R@50": 45.8106,
+      "diff_R@50": 0.51
+    },
+    "shirt": {
+      "paper_R@10": 29.7,
+      "repro_R@10": 29.8332,
+      "diff_R@10": 0.13,
+      "paper_R@50": 48.6,
+      "repro_R@50": 48.8714,
+      "diff_R@50": 0.27
+    },
+    "toptee": {
+      "paper_R@10": 30.6,
+      "repro_R@10": 30.7496,
+      "diff_R@10": 0.15,
+      "paper_R@50": 52.9,
+      "repro_R@50": 52.9322,
+      "diff_R@50": 0.03
+    },
+    "average": {
+      "paper_R@10": 27.8,
+      "repro_R@10": 28.08,
+      "diff_R@10": 0.28,
+      "paper_R@50": 48.9,
+      "repro_R@50": 49.2,
+      "diff_R@50": 0.3
+    }
+  },
+  "elapsed_seconds": 1076.5,
+  "smoke_test": false
+}

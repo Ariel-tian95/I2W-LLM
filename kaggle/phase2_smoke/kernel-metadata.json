@@ -1,0 +1,19 @@
+{
+  "id": "arieltian95/i2w-phase2-smoke",
+  "title": "I2W Phase2 Smoke",
+  "code_file": "phase2_smoke.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [
+    "arieltian95/i2w-experiment-code",
+    "arieltian95/context-i2w-ckpt"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

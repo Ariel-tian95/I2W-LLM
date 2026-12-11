@@ -1,0 +1,25 @@
+{
+  "checkpoint_epoch": 30,
+  "categories": [
+    "dress",
+    "shirt",
+    "toptee"
+  ],
+  "splits": [
+    "probe",
+    "heldout",
+    "all"
+  ],
+  "variants": [
+    "composed_category",
+    "composed_official",
+    "composed_swap",
+    "composed_with",
+    "image_only",
+    "mixture",
+    "text_only_clean",
+    "text_only_official"
+  ],
+  "device": "cuda",
+  "smoke_test": false
+}
