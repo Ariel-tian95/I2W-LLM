@@ -1,0 +1,146 @@
+[
+ {
+  "segment": "full",
+  "method": "baseline",
+  "R10": 23.6,
+  "R50": 45.81,
+  "fix": 0,
+  "break": 0,
+  "p": 1.0
+ },
+ {
+  "segment": "full",
+  "method": "E6",
+  "R10": 25.53,
+  "R50": 48.49,
+  "fix": 77,
+  "break": 38,
+  "p": 0.000351
+ },
+ {
+  "segment": "full",
+  "method": "VLM",
+  "R10": 25.09,
+  "R50": 46.95,
+  "fix": 54,
+  "break": 24,
+  "p": 0.000901
+ },
+ {
+  "segment": "full",
+  "method": "E6+VLM",
+  "R10": 26.97,
+  "R50": 49.78,
+  "fix": 108,
+  "break": 40,
+  "p": 0.0
+ },
+ {
+  "segment": "probe",
+  "method": "baseline",
+  "R10": 23.0,
+  "R50": 47.5,
+  "fix": 0,
+  "break": 0,
+  "p": 1.0
+ },
+ {
+  "segment": "probe",
+  "method": "E6",
+  "R10": 26.0,
+  "R50": 48.0,
+  "fix": 8,
+  "break": 2,
+  "p": 0.109375
+ },
+ {
+  "segment": "probe",
+  "method": "VLM",
+  "R10": 27.5,
+  "R50": 46.5,
+  "fix": 11,
+  "break": 2,
+  "p": 0.022461
+ },
+ {
+  "segment": "probe",
+  "method": "E6+VLM",
+  "R10": 27.5,
+  "R50": 47.0,
+  "fix": 13,
+  "break": 4,
+  "p": 0.049042
+ },
+ {
+  "segment": "holdout",
+  "method": "baseline",
+  "R10": 21.75,
+  "R50": 44.75,
+  "fix": 0,
+  "break": 0,
+  "p": 1.0
+ },
+ {
+  "segment": "holdout",
+  "method": "E6",
+  "R10": 23.5,
+  "R50": 47.5,
+  "fix": 34,
+  "break": 20,
+  "p": 0.075905
+ },
+ {
+  "segment": "holdout",
+  "method": "VLM",
+  "R10": 23.75,
+  "R50": 45.38,
+  "fix": 23,
+  "break": 7,
+  "p": 0.005223
+ },
+ {
+  "segment": "holdout",
+  "method": "E6+VLM",
+  "R10": 25.5,
+  "R50": 49.75,
+  "fix": 45,
+  "break": 15,
+  "p": 0.000135
+ },
+ {
+  "segment": "fresh",
+  "method": "baseline",
+  "R10": 25.17,
+  "R50": 46.31,
+  "fix": 0,
+  "break": 0,
+  "p": 1.0
+ },
+ {
+  "segment": "fresh",
+  "method": "E6",
+  "R10": 27.04,
+  "R50": 49.36,
+  "fix": 35,
+  "break": 16,
+  "p": 0.010974
+ },
+ {
+  "segment": "fresh",
+  "method": "VLM",
+  "R10": 25.66,
+  "R50": 48.28,
+  "fix": 20,
+  "break": 15,
+  "p": 0.49956
+ },
+ {
+  "segment": "fresh",
+  "method": "E6+VLM",
+  "R10": 28.02,
+  "R50": 50.34,
+  "fix": 50,
+  "break": 21,
+  "p": 0.000767
+ }
+]

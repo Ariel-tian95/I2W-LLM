@@ -1,0 +1,147 @@
+[
+ {
+  "index": 0,
+  "instruction": "is shiny and silver with shorter sleeves and fit and flare",
+  "json": {
+   "color": [
+    "silver"
+   ],
+   "sleeve": [
+    "short sleeve"
+   ],
+   "neckline": [
+    "v-neck"
+   ],
+   "silhouette": [
+    "fit and flare"
+   ],
+   "length": [
+    "mid-calf"
+   ],
+   "details": [
+    "shiny fabric"
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "instruction": "is a plain white feminine t shirt and is a tan shirt.",
+  "json": {
+   "color": [
+    "white"
+   ],
+   "sleeve": [
+    "short sleeve"
+   ],
+   "neckline": [
+    "round neck"
+   ],
+   "silhouette": [
+    "a-line"
+   ],
+   "length": [
+    "knee length"
+   ],
+   "details": [
+    "plain design"
+   ]
+  }
+ },
+ {
+  "index": 200,
+  "instruction": "is yellow in color with shorter sleeves and much more colorful and striped",
+  "json": {
+   "color": [
+    "yellow"
+   ],
+   "sleeve": [
+    "short sleeve"
+   ],
+   "neckline": [
+    "v-neck"
+   ],
+   "silhouette": [
+    "a-line"
+   ],
+   "length": [
+    "knee length"
+   ],
+   "details": [
+    "striped pattern"
+   ]
+  }
+ },
+ {
+  "index": 640,
+  "instruction": "Is bright green with an empire waist. and Has a tight belt right in the center.",
+  "json": {
+   "color": [
+    "green"
+   ],
+   "sleeve": [
+    "empire waist"
+   ],
+   "neckline": [
+    "v-neck"
+   ],
+   "silhouette": [
+    "tight fit"
+   ],
+   "length": [
+    "mid-thigh"
+   ],
+   "details": [
+    "tight belt"
+   ]
+  }
+ },
+ {
+  "index": 1000,
+  "instruction": "is shorter and a darker color and is shorter and in black.",
+  "json": {
+   "color": [
+    "black"
+   ],
+   "sleeve": [
+    "short sleeve"
+   ],
+   "neckline": [
+    "round neck"
+   ],
+   "silhouette": [
+    "a-line"
+   ],
+   "length": [
+    "knee length"
+   ],
+   "details": [
+    "bodice ruffles"
+   ]
+  }
+ },
+ {
+  "index": 1500,
+  "instruction": "Is more colorful and more floral and The dress rests lower with no straps and has floral and dark colors.",
+  "json": {
+   "color": [
+    "floral"
+   ],
+   "sleeve": [
+    "no straps"
+   ],
+   "neckline": [
+    "v-neck"
+   ],
+   "silhouette": [
+    "a-line"
+   ],
+   "length": [
+    "ankle length"
+   ],
+   "details": [
+    "floral pattern",
+    "dark colors"
+   ]
+  }
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "full": {
+  "n": 2017,
+  "base": 476,
+  "e6": 515,
+  "vlm": 506,
+  "both": 442,
+  "only_e6": 73,
+  "only_vlm": 64,
+  "union": 579
+ },
+ "probe": {
+  "n": 200,
+  "base": 46,
+  "e6": 52,
+  "vlm": 55,
+  "both": 46,
+  "only_e6": 6,
+  "only_vlm": 9,
+  "union": 61
+ },
+ "holdout": {
+  "n": 800,
+  "base": 174,
+  "e6": 188,
+  "vlm": 190,
+  "both": 156,
+  "only_e6": 32,
+  "only_vlm": 34,
+  "union": 222
+ },
+ "fresh": {
+  "n": 1017,
+  "base": 256,
+  "e6": 275,
+  "vlm": 261,
+  "both": 240,
+  "only_e6": 35,
+  "only_vlm": 21,
+  "union": 296
+ }
+}
