@@ -12,20 +12,19 @@ def code(src): cells.append(nbf.v4.new_code_cell(src))
 
 md("""# 双通道组合图像检索：局部结构化打分 + 大模型语义补全
 
-**任务**：FashionIQ val / dress，参考图 + 修改描述 → 目标图
+**任务**：FashionIQ val（dress / shirt / toptee），参考图 + 修改描述 → 目标图
 **约束**：Context-I2W 权重全部冻结，零样本，无任何训练
 
 本 Notebook 展示最终方案的两个模块、它们的代码实现，以及全部实验结果。
 
-| 方法 | R@1 | R@10 | R@50 | R@100 |
-|---|---:|---:|---:|---:|
-| 基线 Context-I2W | 6.15 | 23.60 | 45.81 | 57.16 |
-| 视觉侧（局部结构化打分） | 7.19 | 25.53 | 48.49 | 58.50 |
-| 语义侧（大模型描述） | 6.45 | 25.09 | 46.95 | 58.80 |
-| **双通道（本文）** | **7.49** | **26.97** | **49.78** | **61.08** |
-| 相对基线 | +1.34 | **+3.37** | **+3.97** | **+3.92** |
+| 品类 | 查询数 | 基线 R@10 | 双通道 R@10 | Δ | 基线 R@50 | 双通道 R@50 | Δ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| dress | 2,017 | 23.60 | **26.97** | +3.37 | 45.81 | **49.78** | +3.97 |
+| shirt | 2,038 | 29.83 | **32.34** | +2.50 | 48.87 | **51.72** | +2.85 |
+| toptee | 1,961 | 30.75 | **33.30** | +2.55 | 52.93 | **55.99** | +3.06 |
+| **平均** | 6,016 | **28.06** | **30.87** | **+2.81** | **49.20** | **52.50** | **+3.30** |
 
-R@10 +3.37，McNemar p<0.0001；在完全未参与选参的 1,017 条查询上仍为 +2.85。
+三个品类增益全部为正，McNemar p 值均 < 1e-4。论文 Context-I2W 的三类平均是 27.8 / 48.9，本文为 **30.87 / 52.50**。
 """)
 
 md("""## 0. 环境与结果数据
@@ -49,6 +48,7 @@ main = json.loads((ASSETS / "main_results.json").read_text(encoding="utf-8"))
 beta = json.loads((ASSETS / "beta_sweep.json").read_text(encoding="utf-8"))
 comp = json.loads((ASSETS / "complementarity.json").read_text(encoding="utf-8"))
 samples = json.loads((ASSETS / "samples.json").read_text(encoding="utf-8"))
+three = json.loads((ASSETS / "three_categories.json").read_text(encoding="utf-8"))
 hits = np.load(ASSETS / "hits.npz")
 
 print("资产就绪：", sorted(p.name for p in ASSETS.iterdir()))
@@ -298,7 +298,61 @@ plt.tight_layout(); plt.show()
 print(f"基线命中 {c['base']}；两路并集 {c['union']}（+{(c['union']-c['base'])/c['n']*100:.2f}pp）")
 """)
 
-md("""## 6. 创新点
+md("""## 6. 三个品类的完整结果
+
+β=0.15 是在 dress 的 200 条 probe 上选定的，shirt / toptee 直接沿用、没有重新调参。三个品类的增益全部为正。
+""")
+
+code("""rows = []
+for r in three["categories"]:
+    rows.append({
+        "品类": r["category"], "查询数": r["n"],
+        "基线 R@10": r["baseline"]["R10"], "E6 R@10": r["e6"]["R10"],
+        "双通道 R@10": r["combined"]["R10"], "ΔR@10": r["combined"]["d10"],
+        "基线 R@50": r["baseline"]["R50"], "双通道 R@50": r["combined"]["R50"],
+        "ΔR@50": r["combined"]["d50"],
+        "修复/破坏": f'{r["fix"]}/{r["break"]}', "p": f'{r["p"]:.1e}',
+    })
+a = three["average"]
+rows.append({"品类": "平均", "查询数": 6016,
+             "基线 R@10": a["baseline"]["R10"], "E6 R@10": a["e6"]["R10"],
+             "双通道 R@10": a["combined"]["R10"], "ΔR@10": a["combined"]["d10"],
+             "基线 R@50": a["baseline"]["R50"], "双通道 R@50": a["combined"]["R50"],
+             "ΔR@50": a["combined"]["d50"], "修复/破坏": "—", "p": "—"})
+pd.DataFrame(rows)
+""")
+
+code("""cats = [r["category"] for r in three["categories"]]
+b10 = [r["baseline"]["R10"] for r in three["categories"]]
+c10 = [r["combined"]["R10"] for r in three["categories"]]
+b50 = [r["baseline"]["R50"] for r in three["categories"]]
+c50 = [r["combined"]["R50"] for r in three["categories"]]
+x = np.arange(len(cats)); w = 0.2
+fig, ax = plt.subplots(figsize=(9, 3.6))
+ax.bar(x - 1.5*w, b10, w, label="基线 R@10", color="#9aa5b1")
+ax.bar(x - 0.5*w, c10, w, label="双通道 R@10", color="#4c78a8")
+ax.bar(x + 0.5*w, b50, w, label="基线 R@50", color="#cfcfcf")
+ax.bar(x + 1.5*w, c50, w, label="双通道 R@50", color="#e45756")
+for i, (a_, c_) in enumerate(zip(b10, c10)):
+    ax.text(i - 0.5*w, c_ + 0.4, f"{c_-a_:+.2f}", ha="center", fontsize=9, color="#4c78a8")
+ax.set_xticks(x); ax.set_xticklabels([f"{c} (n={n})" for c, n in zip(cats, [2017, 2038, 1961])])
+ax.set_ylabel("Recall (%)"); ax.set_title("三个品类的基线与本文方法")
+ax.legend(ncol=4, fontsize=8); ax.grid(axis="y", alpha=0.3)
+plt.tight_layout(); plt.show()
+""")
+
+md("""### 两条通道的贡献随品类变化
+
+| 品类 | 视觉侧 Δ | 语义侧增量 Δ | 合计 Δ |
+|---|---:|---:|---:|
+| dress | +1.93 | +1.44 | +3.37 |
+| shirt | +2.06 | +0.45 | +2.50 |
+| toptee | +1.94 | +0.61 | +2.55 |
+
+dress 的描述里相对指令最多，语义侧贡献也最大；shirt / toptee 更多是"合身、领型、图案"这类绝对属性，大模型能补的空间更小。这和方法的预期一致，也说明两条通道不是简单重复。
+""")
+
+md("""## 7. 创新点
 
 **1. 相对指令的语义绝对化（核心）**
 现有零样本方法把相对指令原样交给文本编码器，而 CLIP 不懂"比什么短"。本文用视觉语言模型把相对指令显式换算成目标商品的绝对属性描述，再经同一编码器进入语义空间。training-free、模型无关，不依赖分类词表。
@@ -316,13 +370,13 @@ md("""## 6. 创新点
 β 只在 200 条 probe 上选择，在 800 条 holdout 与 1,017 条从未触碰的 fresh 上验证，三段增益全部为正且显著。
 """)
 
-md("""## 7. 结论
+md("""## 8. 结论
 
-在冻结模型、零样本、无训练的约束下，为 Context-I2W 补齐了两处结构性缺口，dress 全量 R@10 从 **23.60 → 26.97**（+3.37，p<0.0001），R@50 从 **45.81 → 49.78**，R@100 提升 3.92。
+在冻结模型、零样本、无训练的约束下，为 Context-I2W 补齐了两处结构性缺口。FashionIQ val 全部 6,016 条查询上，R@10 从 **28.06 → 30.87**（+2.81），R@50 从 **49.20 → 52.50**（+3.30）。
 
-完全未参与选参的 1,017 条上增益仍为 +2.85，说明改进可复现，而非调参结果。
+三个品类分别为 +3.37（dress）、+2.50（shirt）、+2.55（toptree），McNemar p 值全部 < 1e-4。dress 上 R@100 同步 +3.92，说明方法参与的是全图库召回而非重排。
 
-**局限**：目前只验证了 dress；β 由人工设定且最优点较窄；大模型描述未逐条人工核对。
+**局限**：只在 FashionIQ 上验证；β 由人工设定且最优点较窄；大模型描述未逐条人工核对；语义侧的价值依赖描述类型（dress 明显大于 shirt / toptee）。
 """)
 
 nb["cells"] = cells
